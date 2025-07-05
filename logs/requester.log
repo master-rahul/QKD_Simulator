@@ -1,0 +1,361 @@
+2025-07-05 12:05:08,905 | INFO | requester | 🧬 Requester Generator started
+2025-07-05 12:05:08,916 | INFO | requester | ✅ Generated Request ID=000001 | Src= 7 → Dst= 5 | Security_Level=2 | Slot_Required= 2 | Arrival_Slot=  0 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:08,920 | INFO | requester | ✅ Generated Request ID=000002 | Src=11 → Dst= 3 | Security_Level=3 | Slot_Required= 2 | Arrival_Slot=  1 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:08,970 | INFO | requester | ✅ Generated Request ID=000003 | Src= 5 → Dst=10 | Security_Level=1 | Slot_Required= 5 | Arrival_Slot=  1 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:09,013 | INFO | requester | ✅ Generated Request ID=000004 | Src= 5 → Dst= 4 | Security_Level=3 | Slot_Required= 2 | Arrival_Slot=  1 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:09,218 | INFO | requester | ✅ Generated Request ID=000005 | Src= 2 → Dst= 7 | Security_Level=3 | Slot_Required= 4 | Arrival_Slot=  1 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:09,392 | INFO | requester | ✅ Generated Request ID=000006 | Src=12 → Dst= 6 | Security_Level=2 | Slot_Required= 5 | Arrival_Slot=  1 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:09,731 | INFO | requester | ✅ Generated Request ID=000007 | Src= 9 → Dst= 5 | Security_Level=1 | Slot_Required= 3 | Arrival_Slot=  1 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:09,748 | INFO | requester | ✅ Generated Request ID=000008 | Src= 9 → Dst= 2 | Security_Level=1 | Slot_Required= 3 | Arrival_Slot=  1 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:09,836 | INFO | requester | ✅ Generated Request ID=000009 | Src= 0 → Dst=12 | Security_Level=3 | Slot_Required= 2 | Arrival_Slot=  1 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:09,840 | INFO | requester | ✅ Generated Request ID=000010 | Src= 3 → Dst= 0 | Security_Level=3 | Slot_Required= 1 | Arrival_Slot=  1 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:09,882 | INFO | requester | ✅ Generated Request ID=000011 | Src=11 → Dst=13 | Security_Level=4 | Slot_Required= 2 | Arrival_Slot=  1 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:05:09,993 | INFO | requester | ✅ Generated Request ID=000012 | Src=11 → Dst=13 | Security_Level=1 | Slot_Required= 4 | Arrival_Slot=  2 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:09,998 | INFO | requester | ✅ Generated Request ID=000013 | Src= 5 → Dst=11 | Security_Level=1 | Slot_Required= 2 | Arrival_Slot=  2 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:10,031 | INFO | requester | ✅ Generated Request ID=000014 | Src= 2 → Dst= 9 | Security_Level=1 | Slot_Required= 1 | Arrival_Slot=  2 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:10,188 | INFO | requester | ✅ Generated Request ID=000015 | Src= 4 → Dst= 6 | Security_Level=3 | Slot_Required= 3 | Arrival_Slot=  2 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:10,307 | INFO | requester | ✅ Generated Request ID=000016 | Src=11 → Dst=10 | Security_Level=4 | Slot_Required= 4 | Arrival_Slot=  2 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:10,344 | INFO | requester | ✅ Generated Request ID=000017 | Src= 1 → Dst=10 | Security_Level=3 | Slot_Required= 1 | Arrival_Slot=  2 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:10,478 | INFO | requester | ✅ Generated Request ID=000018 | Src= 6 → Dst= 8 | Security_Level=2 | Slot_Required= 1 | Arrival_Slot=  2 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:10,726 | INFO | requester | ✅ Generated Request ID=000019 | Src= 5 → Dst= 0 | Security_Level=4 | Slot_Required= 5 | Arrival_Slot=  2 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:10,731 | INFO | requester | ✅ Generated Request ID=000020 | Src=11 → Dst=10 | Security_Level=4 | Slot_Required= 1 | Arrival_Slot=  2 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:10,982 | INFO | requester | ✅ Generated Request ID=000021 | Src= 3 → Dst=10 | Security_Level=3 | Slot_Required= 3 | Arrival_Slot=  3 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:11,166 | INFO | requester | ✅ Generated Request ID=000022 | Src= 4 → Dst=12 | Security_Level=1 | Slot_Required= 2 | Arrival_Slot=  3 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:11,232 | INFO | requester | ✅ Generated Request ID=000023 | Src= 7 → Dst= 6 | Security_Level=4 | Slot_Required= 5 | Arrival_Slot=  3 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:11,262 | INFO | requester | ✅ Generated Request ID=000024 | Src= 7 → Dst= 1 | Security_Level=1 | Slot_Required= 5 | Arrival_Slot=  3 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:11,740 | INFO | requester | ✅ Generated Request ID=000025 | Src= 8 → Dst= 4 | Security_Level=4 | Slot_Required= 2 | Arrival_Slot=  3 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:05:11,807 | INFO | requester | ✅ Generated Request ID=000026 | Src=13 → Dst=12 | Security_Level=3 | Slot_Required= 5 | Arrival_Slot=  3 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:11,822 | INFO | requester | ✅ Generated Request ID=000027 | Src= 3 → Dst=13 | Security_Level=1 | Slot_Required= 4 | Arrival_Slot=  3 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:11,841 | INFO | requester | ✅ Generated Request ID=000028 | Src=10 → Dst= 0 | Security_Level=2 | Slot_Required= 5 | Arrival_Slot=  3 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:12,126 | INFO | requester | ✅ Generated Request ID=000029 | Src=11 → Dst= 0 | Security_Level=2 | Slot_Required= 2 | Arrival_Slot=  4 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:12,270 | INFO | requester | ✅ Generated Request ID=000030 | Src= 4 → Dst= 3 | Security_Level=1 | Slot_Required= 2 | Arrival_Slot=  4 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:12,522 | INFO | requester | ✅ Generated Request ID=000031 | Src=11 → Dst=12 | Security_Level=3 | Slot_Required= 1 | Arrival_Slot=  4 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:12,724 | INFO | requester | ✅ Generated Request ID=000032 | Src= 0 → Dst= 2 | Security_Level=3 | Slot_Required= 1 | Arrival_Slot=  4 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:12,844 | INFO | requester | ✅ Generated Request ID=000033 | Src= 7 → Dst=11 | Security_Level=1 | Slot_Required= 4 | Arrival_Slot=  4 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:13,391 | INFO | requester | ✅ Generated Request ID=000034 | Src= 1 → Dst= 4 | Security_Level=4 | Slot_Required= 5 | Arrival_Slot=  5 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:05:13,468 | INFO | requester | ✅ Generated Request ID=000035 | Src= 0 → Dst= 2 | Security_Level=3 | Slot_Required= 4 | Arrival_Slot=  5 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:13,588 | INFO | requester | ✅ Generated Request ID=000036 | Src= 3 → Dst= 4 | Security_Level=4 | Slot_Required= 1 | Arrival_Slot=  5 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:13,854 | INFO | requester | ✅ Generated Request ID=000037 | Src= 7 → Dst= 9 | Security_Level=2 | Slot_Required= 5 | Arrival_Slot=  5 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:13,998 | INFO | requester | ✅ Generated Request ID=000038 | Src= 9 → Dst= 3 | Security_Level=3 | Slot_Required= 3 | Arrival_Slot=  6 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:14,295 | INFO | requester | ✅ Generated Request ID=000039 | Src= 5 → Dst=10 | Security_Level=4 | Slot_Required= 3 | Arrival_Slot=  6 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:14,428 | INFO | requester | ✅ Generated Request ID=000040 | Src= 5 → Dst= 2 | Security_Level=2 | Slot_Required= 1 | Arrival_Slot=  6 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:14,616 | INFO | requester | ✅ Generated Request ID=000041 | Src= 8 → Dst= 6 | Security_Level=3 | Slot_Required= 1 | Arrival_Slot=  6 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:14,623 | INFO | requester | ✅ Generated Request ID=000042 | Src= 0 → Dst= 5 | Security_Level=1 | Slot_Required= 5 | Arrival_Slot=  6 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:14,662 | INFO | requester | ✅ Generated Request ID=000043 | Src= 6 → Dst=13 | Security_Level=1 | Slot_Required= 5 | Arrival_Slot=  6 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:14,713 | INFO | requester | ✅ Generated Request ID=000044 | Src= 1 → Dst=12 | Security_Level=3 | Slot_Required= 5 | Arrival_Slot=  6 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:14,726 | INFO | requester | ✅ Generated Request ID=000045 | Src= 2 → Dst=12 | Security_Level=2 | Slot_Required= 1 | Arrival_Slot=  6 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:14,770 | INFO | requester | ✅ Generated Request ID=000046 | Src= 0 → Dst= 3 | Security_Level=2 | Slot_Required= 5 | Arrival_Slot=  6 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:14,786 | INFO | requester | ✅ Generated Request ID=000047 | Src= 1 → Dst=10 | Security_Level=3 | Slot_Required= 5 | Arrival_Slot=  6 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:14,835 | INFO | requester | ✅ Generated Request ID=000048 | Src= 2 → Dst=11 | Security_Level=1 | Slot_Required= 1 | Arrival_Slot=  6 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:14,992 | INFO | requester | ✅ Generated Request ID=000049 | Src=13 → Dst=10 | Security_Level=4 | Slot_Required= 1 | Arrival_Slot=  7 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:15,065 | INFO | requester | ✅ Generated Request ID=000050 | Src= 3 → Dst= 4 | Security_Level=1 | Slot_Required= 5 | Arrival_Slot=  7 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:15,137 | INFO | requester | ✅ Generated Request ID=000051 | Src= 1 → Dst=12 | Security_Level=2 | Slot_Required= 1 | Arrival_Slot=  7 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:15,176 | INFO | requester | ✅ Generated Request ID=000052 | Src= 3 → Dst= 0 | Security_Level=3 | Slot_Required= 4 | Arrival_Slot=  7 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:15,223 | INFO | requester | ✅ Generated Request ID=000053 | Src= 9 → Dst= 7 | Security_Level=4 | Slot_Required= 3 | Arrival_Slot=  7 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:05:15,637 | INFO | requester | ✅ Generated Request ID=000054 | Src=10 → Dst= 2 | Security_Level=1 | Slot_Required= 4 | Arrival_Slot=  7 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:15,793 | INFO | requester | ✅ Generated Request ID=000055 | Src= 5 → Dst=10 | Security_Level=1 | Slot_Required= 1 | Arrival_Slot=  7 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:15,935 | INFO | requester | ✅ Generated Request ID=000056 | Src= 1 → Dst= 6 | Security_Level=3 | Slot_Required= 2 | Arrival_Slot=  8 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:15,963 | INFO | requester | ✅ Generated Request ID=000057 | Src= 6 → Dst= 2 | Security_Level=2 | Slot_Required= 1 | Arrival_Slot=  8 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:16,161 | INFO | requester | ✅ Generated Request ID=000058 | Src= 8 → Dst= 3 | Security_Level=1 | Slot_Required= 3 | Arrival_Slot=  8 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:16,188 | INFO | requester | ✅ Generated Request ID=000059 | Src=12 → Dst=13 | Security_Level=1 | Slot_Required= 5 | Arrival_Slot=  8 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:16,265 | INFO | requester | ✅ Generated Request ID=000060 | Src=10 → Dst= 4 | Security_Level=2 | Slot_Required= 5 | Arrival_Slot=  8 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:16,953 | INFO | requester | ✅ Generated Request ID=000061 | Src= 4 → Dst=10 | Security_Level=4 | Slot_Required= 5 | Arrival_Slot=  9 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:17,112 | INFO | requester | ✅ Generated Request ID=000062 | Src= 0 → Dst= 8 | Security_Level=3 | Slot_Required= 3 | Arrival_Slot=  9 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:17,236 | INFO | requester | ✅ Generated Request ID=000063 | Src= 1 → Dst= 7 | Security_Level=1 | Slot_Required= 1 | Arrival_Slot=  9 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:17,409 | INFO | requester | ✅ Generated Request ID=000064 | Src=13 → Dst= 9 | Security_Level=4 | Slot_Required= 4 | Arrival_Slot=  9 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:17,687 | INFO | requester | ✅ Generated Request ID=000065 | Src= 3 → Dst= 1 | Security_Level=4 | Slot_Required= 3 | Arrival_Slot=  9 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:17,912 | INFO | requester | ✅ Generated Request ID=000066 | Src= 8 → Dst= 7 | Security_Level=3 | Slot_Required= 5 | Arrival_Slot=  9 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:17,953 | INFO | requester | ✅ Generated Request ID=000067 | Src= 5 → Dst= 3 | Security_Level=1 | Slot_Required= 1 | Arrival_Slot= 10 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:17,959 | INFO | requester | ✅ Generated Request ID=000068 | Src= 3 → Dst= 5 | Security_Level=1 | Slot_Required= 5 | Arrival_Slot= 10 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:18,020 | INFO | requester | ✅ Generated Request ID=000069 | Src= 0 → Dst=12 | Security_Level=3 | Slot_Required= 3 | Arrival_Slot= 10 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:18,070 | INFO | requester | ✅ Generated Request ID=000070 | Src= 3 → Dst= 2 | Security_Level=4 | Slot_Required= 5 | Arrival_Slot= 10 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:05:18,107 | INFO | requester | ✅ Generated Request ID=000071 | Src=10 → Dst= 6 | Security_Level=1 | Slot_Required= 3 | Arrival_Slot= 10 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:18,537 | INFO | requester | ✅ Generated Request ID=000072 | Src= 5 → Dst= 3 | Security_Level=1 | Slot_Required= 1 | Arrival_Slot= 10 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:18,853 | INFO | requester | ✅ Generated Request ID=000073 | Src= 3 → Dst= 9 | Security_Level=1 | Slot_Required= 3 | Arrival_Slot= 10 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:18,910 | INFO | requester | ✅ Generated Request ID=000074 | Src= 9 → Dst= 2 | Security_Level=2 | Slot_Required= 3 | Arrival_Slot= 10 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:19,070 | INFO | requester | ✅ Generated Request ID=000075 | Src= 4 → Dst= 5 | Security_Level=4 | Slot_Required= 1 | Arrival_Slot= 11 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:05:19,146 | INFO | requester | ✅ Generated Request ID=000076 | Src= 2 → Dst= 9 | Security_Level=1 | Slot_Required= 4 | Arrival_Slot= 11 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:19,515 | INFO | requester | ✅ Generated Request ID=000077 | Src= 3 → Dst= 2 | Security_Level=2 | Slot_Required= 4 | Arrival_Slot= 11 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:19,607 | INFO | requester | ✅ Generated Request ID=000078 | Src= 2 → Dst=12 | Security_Level=2 | Slot_Required= 3 | Arrival_Slot= 11 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:19,657 | INFO | requester | ✅ Generated Request ID=000079 | Src= 4 → Dst= 5 | Security_Level=1 | Slot_Required= 3 | Arrival_Slot= 11 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:19,705 | INFO | requester | ✅ Generated Request ID=000080 | Src= 1 → Dst= 8 | Security_Level=2 | Slot_Required= 5 | Arrival_Slot= 11 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:19,833 | INFO | requester | ✅ Generated Request ID=000081 | Src= 4 → Dst=11 | Security_Level=1 | Slot_Required= 3 | Arrival_Slot= 11 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:19,884 | INFO | requester | ✅ Generated Request ID=000082 | Src=10 → Dst= 9 | Security_Level=2 | Slot_Required= 3 | Arrival_Slot= 11 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:20,020 | INFO | requester | ✅ Generated Request ID=000083 | Src= 6 → Dst=13 | Security_Level=3 | Slot_Required= 1 | Arrival_Slot= 12 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:20,367 | INFO | requester | ✅ Generated Request ID=000084 | Src=13 → Dst= 3 | Security_Level=3 | Slot_Required= 4 | Arrival_Slot= 12 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:20,448 | INFO | requester | ✅ Generated Request ID=000085 | Src= 1 → Dst= 0 | Security_Level=2 | Slot_Required= 1 | Arrival_Slot= 12 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:20,491 | INFO | requester | ✅ Generated Request ID=000086 | Src=11 → Dst=12 | Security_Level=3 | Slot_Required= 2 | Arrival_Slot= 12 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:21,397 | INFO | requester | ✅ Generated Request ID=000087 | Src= 6 → Dst= 9 | Security_Level=3 | Slot_Required= 4 | Arrival_Slot= 13 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:21,508 | INFO | requester | ✅ Generated Request ID=000088 | Src= 1 → Dst=10 | Security_Level=4 | Slot_Required= 5 | Arrival_Slot= 13 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:05:21,524 | INFO | requester | ✅ Generated Request ID=000089 | Src=13 → Dst= 8 | Security_Level=2 | Slot_Required= 2 | Arrival_Slot= 13 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:21,533 | INFO | requester | ✅ Generated Request ID=000090 | Src= 5 → Dst= 2 | Security_Level=2 | Slot_Required= 1 | Arrival_Slot= 13 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:21,553 | INFO | requester | ✅ Generated Request ID=000091 | Src= 8 → Dst=10 | Security_Level=1 | Slot_Required= 5 | Arrival_Slot= 13 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:21,704 | INFO | requester | ✅ Generated Request ID=000092 | Src= 6 → Dst= 5 | Security_Level=1 | Slot_Required= 4 | Arrival_Slot= 13 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:21,943 | INFO | requester | ✅ Generated Request ID=000093 | Src= 9 → Dst= 2 | Security_Level=1 | Slot_Required= 4 | Arrival_Slot= 14 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:22,030 | INFO | requester | ✅ Generated Request ID=000094 | Src= 5 → Dst= 0 | Security_Level=3 | Slot_Required= 1 | Arrival_Slot= 14 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:22,043 | INFO | requester | ✅ Generated Request ID=000095 | Src= 8 → Dst=13 | Security_Level=2 | Slot_Required= 4 | Arrival_Slot= 14 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:22,116 | INFO | requester | ✅ Generated Request ID=000096 | Src= 4 → Dst= 3 | Security_Level=3 | Slot_Required= 4 | Arrival_Slot= 14 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:22,949 | INFO | requester | ✅ Generated Request ID=000097 | Src= 2 → Dst= 6 | Security_Level=2 | Slot_Required= 2 | Arrival_Slot= 15 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:23,064 | INFO | requester | ✅ Generated Request ID=000098 | Src=11 → Dst= 4 | Security_Level=2 | Slot_Required= 5 | Arrival_Slot= 15 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:23,596 | INFO | requester | ✅ Generated Request ID=000099 | Src= 7 → Dst=11 | Security_Level=2 | Slot_Required= 1 | Arrival_Slot= 15 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:23,895 | INFO | requester | ✅ Generated Request ID=000100 | Src= 8 → Dst= 9 | Security_Level=1 | Slot_Required= 3 | Arrival_Slot= 15 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:23,899 | INFO | requester | ✅ Generated Request ID=000101 | Src= 3 → Dst=11 | Security_Level=3 | Slot_Required= 4 | Arrival_Slot= 15 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:24,096 | INFO | requester | ✅ Generated Request ID=000102 | Src=12 → Dst= 1 | Security_Level=3 | Slot_Required= 1 | Arrival_Slot= 16 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:24,271 | INFO | requester | ✅ Generated Request ID=000103 | Src= 3 → Dst= 1 | Security_Level=3 | Slot_Required= 5 | Arrival_Slot= 16 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:24,387 | INFO | requester | ✅ Generated Request ID=000104 | Src= 9 → Dst=11 | Security_Level=3 | Slot_Required= 4 | Arrival_Slot= 16 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:24,437 | INFO | requester | ✅ Generated Request ID=000105 | Src= 0 → Dst=13 | Security_Level=2 | Slot_Required= 2 | Arrival_Slot= 16 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:24,595 | INFO | requester | ✅ Generated Request ID=000106 | Src= 1 → Dst=13 | Security_Level=1 | Slot_Required= 3 | Arrival_Slot= 16 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:24,618 | INFO | requester | ✅ Generated Request ID=000107 | Src= 1 → Dst= 5 | Security_Level=2 | Slot_Required= 4 | Arrival_Slot= 16 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:24,704 | INFO | requester | ✅ Generated Request ID=000108 | Src=13 → Dst= 9 | Security_Level=2 | Slot_Required= 4 | Arrival_Slot= 16 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:24,800 | INFO | requester | ✅ Generated Request ID=000109 | Src=11 → Dst= 8 | Security_Level=3 | Slot_Required= 4 | Arrival_Slot= 16 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:25,265 | INFO | requester | ✅ Generated Request ID=000110 | Src= 6 → Dst= 1 | Security_Level=4 | Slot_Required= 2 | Arrival_Slot= 17 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:25,579 | INFO | requester | ✅ Generated Request ID=000111 | Src= 2 → Dst= 6 | Security_Level=1 | Slot_Required= 4 | Arrival_Slot= 17 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:25,624 | INFO | requester | ✅ Generated Request ID=000112 | Src= 3 → Dst= 2 | Security_Level=1 | Slot_Required= 5 | Arrival_Slot= 17 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:25,729 | INFO | requester | ✅ Generated Request ID=000113 | Src= 6 → Dst= 4 | Security_Level=3 | Slot_Required= 2 | Arrival_Slot= 17 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:25,758 | INFO | requester | ✅ Generated Request ID=000114 | Src= 8 → Dst= 5 | Security_Level=1 | Slot_Required= 4 | Arrival_Slot= 17 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:26,124 | INFO | requester | ✅ Generated Request ID=000115 | Src= 4 → Dst= 1 | Security_Level=3 | Slot_Required= 1 | Arrival_Slot= 18 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:26,436 | INFO | requester | ✅ Generated Request ID=000116 | Src= 5 → Dst=11 | Security_Level=1 | Slot_Required= 2 | Arrival_Slot= 18 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:26,494 | INFO | requester | ✅ Generated Request ID=000117 | Src=10 → Dst= 5 | Security_Level=2 | Slot_Required= 4 | Arrival_Slot= 18 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:26,652 | INFO | requester | ✅ Generated Request ID=000118 | Src=11 → Dst=10 | Security_Level=3 | Slot_Required= 1 | Arrival_Slot= 18 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:26,798 | INFO | requester | ✅ Generated Request ID=000119 | Src=13 → Dst= 9 | Security_Level=1 | Slot_Required= 5 | Arrival_Slot= 18 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:26,823 | INFO | requester | ✅ Generated Request ID=000120 | Src=12 → Dst=13 | Security_Level=4 | Slot_Required= 3 | Arrival_Slot= 18 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:27,044 | INFO | requester | ✅ Generated Request ID=000121 | Src= 9 → Dst= 3 | Security_Level=2 | Slot_Required= 2 | Arrival_Slot= 19 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:27,161 | INFO | requester | ✅ Generated Request ID=000122 | Src= 8 → Dst=12 | Security_Level=4 | Slot_Required= 2 | Arrival_Slot= 19 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:05:27,388 | INFO | requester | ✅ Generated Request ID=000123 | Src= 5 → Dst= 3 | Security_Level=3 | Slot_Required= 5 | Arrival_Slot= 19 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:27,504 | INFO | requester | ✅ Generated Request ID=000124 | Src= 2 → Dst= 7 | Security_Level=2 | Slot_Required= 3 | Arrival_Slot= 19 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:27,507 | INFO | requester | ✅ Generated Request ID=000125 | Src= 2 → Dst= 5 | Security_Level=2 | Slot_Required= 5 | Arrival_Slot= 19 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:27,569 | INFO | requester | ✅ Generated Request ID=000126 | Src= 9 → Dst= 4 | Security_Level=3 | Slot_Required= 1 | Arrival_Slot= 19 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:27,574 | INFO | requester | ✅ Generated Request ID=000127 | Src= 4 → Dst=10 | Security_Level=4 | Slot_Required= 3 | Arrival_Slot= 19 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:05:27,971 | INFO | requester | ✅ Generated Request ID=000128 | Src= 5 → Dst= 4 | Security_Level=4 | Slot_Required= 1 | Arrival_Slot= 20 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:28,287 | INFO | requester | ✅ Generated Request ID=000129 | Src= 1 → Dst= 2 | Security_Level=2 | Slot_Required= 3 | Arrival_Slot= 20 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:28,555 | INFO | requester | ✅ Generated Request ID=000130 | Src= 0 → Dst= 9 | Security_Level=4 | Slot_Required= 2 | Arrival_Slot= 20 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:28,610 | INFO | requester | ✅ Generated Request ID=000131 | Src=12 → Dst= 3 | Security_Level=4 | Slot_Required= 4 | Arrival_Slot= 20 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:28,619 | INFO | requester | ✅ Generated Request ID=000132 | Src=13 → Dst=12 | Security_Level=1 | Slot_Required= 1 | Arrival_Slot= 20 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:28,936 | INFO | requester | ✅ Generated Request ID=000133 | Src=11 → Dst=12 | Security_Level=1 | Slot_Required= 2 | Arrival_Slot= 20 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:29,382 | INFO | requester | ✅ Generated Request ID=000134 | Src=13 → Dst= 1 | Security_Level=4 | Slot_Required= 4 | Arrival_Slot= 21 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:29,396 | INFO | requester | ✅ Generated Request ID=000135 | Src=12 → Dst= 2 | Security_Level=2 | Slot_Required= 4 | Arrival_Slot= 21 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:29,496 | INFO | requester | ✅ Generated Request ID=000136 | Src= 9 → Dst=10 | Security_Level=3 | Slot_Required= 5 | Arrival_Slot= 21 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:29,506 | INFO | requester | ✅ Generated Request ID=000137 | Src= 1 → Dst= 4 | Security_Level=2 | Slot_Required= 2 | Arrival_Slot= 21 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:29,721 | INFO | requester | ✅ Generated Request ID=000138 | Src=12 → Dst= 2 | Security_Level=3 | Slot_Required= 2 | Arrival_Slot= 21 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:29,939 | INFO | requester | ✅ Generated Request ID=000139 | Src= 2 → Dst=13 | Security_Level=4 | Slot_Required= 3 | Arrival_Slot= 21 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:29,960 | INFO | requester | ✅ Generated Request ID=000140 | Src= 2 → Dst=13 | Security_Level=4 | Slot_Required= 5 | Arrival_Slot= 22 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:30,056 | INFO | requester | ✅ Generated Request ID=000141 | Src= 5 → Dst= 9 | Security_Level=1 | Slot_Required= 1 | Arrival_Slot= 22 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:30,176 | INFO | requester | ✅ Generated Request ID=000142 | Src=11 → Dst=10 | Security_Level=1 | Slot_Required= 4 | Arrival_Slot= 22 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:30,223 | INFO | requester | ✅ Generated Request ID=000143 | Src=12 → Dst= 1 | Security_Level=4 | Slot_Required= 5 | Arrival_Slot= 22 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:05:30,536 | INFO | requester | ✅ Generated Request ID=000144 | Src=10 → Dst= 8 | Security_Level=2 | Slot_Required= 2 | Arrival_Slot= 22 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:30,620 | INFO | requester | ✅ Generated Request ID=000145 | Src= 2 → Dst= 7 | Security_Level=3 | Slot_Required= 1 | Arrival_Slot= 22 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:30,655 | INFO | requester | ✅ Generated Request ID=000146 | Src=13 → Dst= 5 | Security_Level=2 | Slot_Required= 5 | Arrival_Slot= 22 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:30,775 | INFO | requester | ✅ Generated Request ID=000147 | Src= 7 → Dst= 4 | Security_Level=1 | Slot_Required= 3 | Arrival_Slot= 22 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:30,976 | INFO | requester | ✅ Generated Request ID=000148 | Src= 1 → Dst=13 | Security_Level=3 | Slot_Required= 1 | Arrival_Slot= 23 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:31,010 | INFO | requester | ✅ Generated Request ID=000149 | Src=12 → Dst= 0 | Security_Level=2 | Slot_Required= 4 | Arrival_Slot= 23 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:31,070 | INFO | requester | ✅ Generated Request ID=000150 | Src= 0 → Dst= 2 | Security_Level=4 | Slot_Required= 2 | Arrival_Slot= 23 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:31,869 | INFO | requester | ✅ Generated Request ID=000151 | Src= 6 → Dst= 3 | Security_Level=4 | Slot_Required= 2 | Arrival_Slot= 23 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:32,027 | INFO | requester | ✅ Generated Request ID=000152 | Src= 6 → Dst= 2 | Security_Level=2 | Slot_Required= 1 | Arrival_Slot= 24 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:32,113 | INFO | requester | ✅ Generated Request ID=000153 | Src= 2 → Dst=10 | Security_Level=2 | Slot_Required= 1 | Arrival_Slot= 24 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:32,223 | INFO | requester | ✅ Generated Request ID=000154 | Src= 2 → Dst=11 | Security_Level=3 | Slot_Required= 1 | Arrival_Slot= 24 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:32,242 | INFO | requester | ✅ Generated Request ID=000155 | Src= 0 → Dst= 7 | Security_Level=2 | Slot_Required= 2 | Arrival_Slot= 24 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:32,285 | INFO | requester | ✅ Generated Request ID=000156 | Src=10 → Dst= 4 | Security_Level=1 | Slot_Required= 2 | Arrival_Slot= 24 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:32,352 | INFO | requester | ✅ Generated Request ID=000157 | Src=13 → Dst= 7 | Security_Level=1 | Slot_Required= 3 | Arrival_Slot= 24 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:32,487 | INFO | requester | ✅ Generated Request ID=000158 | Src= 5 → Dst=13 | Security_Level=4 | Slot_Required= 4 | Arrival_Slot= 24 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:32,532 | INFO | requester | ✅ Generated Request ID=000159 | Src=12 → Dst=13 | Security_Level=3 | Slot_Required= 5 | Arrival_Slot= 24 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:32,574 | INFO | requester | ✅ Generated Request ID=000160 | Src=12 → Dst= 1 | Security_Level=3 | Slot_Required= 4 | Arrival_Slot= 24 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:32,588 | INFO | requester | ✅ Generated Request ID=000161 | Src= 8 → Dst=10 | Security_Level=2 | Slot_Required= 5 | Arrival_Slot= 24 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:32,737 | INFO | requester | ✅ Generated Request ID=000162 | Src= 3 → Dst=12 | Security_Level=4 | Slot_Required= 3 | Arrival_Slot= 24 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:32,777 | INFO | requester | ✅ Generated Request ID=000163 | Src=13 → Dst= 1 | Security_Level=3 | Slot_Required= 2 | Arrival_Slot= 24 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:33,130 | INFO | requester | ✅ Generated Request ID=000164 | Src= 2 → Dst= 3 | Security_Level=4 | Slot_Required= 2 | Arrival_Slot= 25 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:33,425 | INFO | requester | ✅ Generated Request ID=000165 | Src=11 → Dst= 8 | Security_Level=3 | Slot_Required= 5 | Arrival_Slot= 25 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:33,436 | INFO | requester | ✅ Generated Request ID=000166 | Src=11 → Dst= 6 | Security_Level=3 | Slot_Required= 1 | Arrival_Slot= 25 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:33,482 | INFO | requester | ✅ Generated Request ID=000167 | Src=10 → Dst=13 | Security_Level=1 | Slot_Required= 4 | Arrival_Slot= 25 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:33,650 | INFO | requester | ✅ Generated Request ID=000168 | Src= 3 → Dst= 2 | Security_Level=3 | Slot_Required= 1 | Arrival_Slot= 25 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:33,691 | INFO | requester | ✅ Generated Request ID=000169 | Src= 1 → Dst=11 | Security_Level=2 | Slot_Required= 3 | Arrival_Slot= 25 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:33,712 | INFO | requester | ✅ Generated Request ID=000170 | Src=13 → Dst= 2 | Security_Level=3 | Slot_Required= 3 | Arrival_Slot= 25 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:34,124 | INFO | requester | ✅ Generated Request ID=000171 | Src=11 → Dst= 6 | Security_Level=1 | Slot_Required= 1 | Arrival_Slot= 26 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:34,253 | INFO | requester | ✅ Generated Request ID=000172 | Src= 8 → Dst= 9 | Security_Level=3 | Slot_Required= 4 | Arrival_Slot= 26 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:34,349 | INFO | requester | ✅ Generated Request ID=000173 | Src=13 → Dst=10 | Security_Level=1 | Slot_Required= 3 | Arrival_Slot= 26 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:34,579 | INFO | requester | ✅ Generated Request ID=000174 | Src= 1 → Dst= 7 | Security_Level=1 | Slot_Required= 5 | Arrival_Slot= 26 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:34,827 | INFO | requester | ✅ Generated Request ID=000175 | Src=12 → Dst= 5 | Security_Level=4 | Slot_Required= 1 | Arrival_Slot= 26 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:34,858 | INFO | requester | ✅ Generated Request ID=000176 | Src= 4 → Dst= 5 | Security_Level=2 | Slot_Required= 2 | Arrival_Slot= 26 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:34,874 | INFO | requester | ✅ Generated Request ID=000177 | Src=11 → Dst=13 | Security_Level=3 | Slot_Required= 1 | Arrival_Slot= 26 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:34,958 | INFO | requester | ✅ Generated Request ID=000178 | Src=11 → Dst=12 | Security_Level=2 | Slot_Required= 3 | Arrival_Slot= 26 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:35,041 | INFO | requester | ✅ Generated Request ID=000179 | Src= 7 → Dst= 2 | Security_Level=1 | Slot_Required= 3 | Arrival_Slot= 27 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:35,141 | INFO | requester | ✅ Generated Request ID=000180 | Src= 0 → Dst=12 | Security_Level=3 | Slot_Required= 1 | Arrival_Slot= 27 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:35,340 | INFO | requester | ✅ Generated Request ID=000181 | Src= 1 → Dst=10 | Security_Level=1 | Slot_Required= 4 | Arrival_Slot= 27 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:35,513 | INFO | requester | ✅ Generated Request ID=000182 | Src= 4 → Dst=12 | Security_Level=3 | Slot_Required= 4 | Arrival_Slot= 27 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:36,140 | INFO | requester | ✅ Generated Request ID=000183 | Src= 2 → Dst= 4 | Security_Level=3 | Slot_Required= 2 | Arrival_Slot= 28 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:36,156 | INFO | requester | ✅ Generated Request ID=000184 | Src=11 → Dst=10 | Security_Level=2 | Slot_Required= 3 | Arrival_Slot= 28 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:36,236 | INFO | requester | ✅ Generated Request ID=000185 | Src= 6 → Dst= 1 | Security_Level=3 | Slot_Required= 5 | Arrival_Slot= 28 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:36,299 | INFO | requester | ✅ Generated Request ID=000186 | Src=12 → Dst= 2 | Security_Level=4 | Slot_Required= 5 | Arrival_Slot= 28 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:05:36,595 | INFO | requester | ✅ Generated Request ID=000187 | Src=11 → Dst= 4 | Security_Level=4 | Slot_Required= 3 | Arrival_Slot= 28 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:36,638 | INFO | requester | ✅ Generated Request ID=000188 | Src= 1 → Dst= 5 | Security_Level=2 | Slot_Required= 3 | Arrival_Slot= 28 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:36,670 | INFO | requester | ✅ Generated Request ID=000189 | Src= 2 → Dst=12 | Security_Level=4 | Slot_Required= 2 | Arrival_Slot= 28 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:05:36,759 | INFO | requester | ✅ Generated Request ID=000190 | Src=11 → Dst= 7 | Security_Level=3 | Slot_Required= 3 | Arrival_Slot= 28 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:36,842 | INFO | requester | ✅ Generated Request ID=000191 | Src=10 → Dst= 9 | Security_Level=4 | Slot_Required= 5 | Arrival_Slot= 28 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:36,891 | INFO | requester | ✅ Generated Request ID=000192 | Src=11 → Dst= 8 | Security_Level=2 | Slot_Required= 3 | Arrival_Slot= 28 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:36,934 | INFO | requester | ✅ Generated Request ID=000193 | Src=10 → Dst= 6 | Security_Level=1 | Slot_Required= 2 | Arrival_Slot= 28 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:37,324 | INFO | requester | ✅ Generated Request ID=000194 | Src=13 → Dst= 9 | Security_Level=1 | Slot_Required= 5 | Arrival_Slot= 29 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:37,417 | INFO | requester | ✅ Generated Request ID=000195 | Src=11 → Dst= 4 | Security_Level=4 | Slot_Required= 1 | Arrival_Slot= 29 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:37,716 | INFO | requester | ✅ Generated Request ID=000196 | Src= 5 → Dst= 0 | Security_Level=2 | Slot_Required= 3 | Arrival_Slot= 29 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:37,837 | INFO | requester | ✅ Generated Request ID=000197 | Src= 9 → Dst=13 | Security_Level=2 | Slot_Required= 3 | Arrival_Slot= 29 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:37,845 | INFO | requester | ✅ Generated Request ID=000198 | Src=12 → Dst= 1 | Security_Level=4 | Slot_Required= 1 | Arrival_Slot= 29 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:38,931 | INFO | requester | ✅ Generated Request ID=000199 | Src= 7 → Dst= 3 | Security_Level=2 | Slot_Required= 4 | Arrival_Slot= 30 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:39,203 | INFO | requester | ✅ Generated Request ID=000200 | Src=10 → Dst= 6 | Security_Level=1 | Slot_Required= 5 | Arrival_Slot= 31 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:39,724 | INFO | requester | ✅ Generated Request ID=000201 | Src= 7 → Dst= 9 | Security_Level=3 | Slot_Required= 4 | Arrival_Slot= 31 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:40,116 | INFO | requester | ✅ Generated Request ID=000202 | Src= 9 → Dst= 8 | Security_Level=2 | Slot_Required= 2 | Arrival_Slot= 32 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:40,403 | INFO | requester | ✅ Generated Request ID=000203 | Src= 6 → Dst=13 | Security_Level=2 | Slot_Required= 2 | Arrival_Slot= 32 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:40,435 | INFO | requester | ✅ Generated Request ID=000204 | Src=11 → Dst= 9 | Security_Level=1 | Slot_Required= 3 | Arrival_Slot= 32 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:40,540 | INFO | requester | ✅ Generated Request ID=000205 | Src=11 → Dst=13 | Security_Level=3 | Slot_Required= 1 | Arrival_Slot= 32 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:40,581 | INFO | requester | ✅ Generated Request ID=000206 | Src=13 → Dst= 2 | Security_Level=3 | Slot_Required= 3 | Arrival_Slot= 32 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:40,658 | INFO | requester | ✅ Generated Request ID=000207 | Src=11 → Dst= 3 | Security_Level=3 | Slot_Required= 2 | Arrival_Slot= 32 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:40,667 | INFO | requester | ✅ Generated Request ID=000208 | Src= 8 → Dst= 5 | Security_Level=2 | Slot_Required= 3 | Arrival_Slot= 32 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:40,739 | INFO | requester | ✅ Generated Request ID=000209 | Src= 5 → Dst=11 | Security_Level=4 | Slot_Required= 2 | Arrival_Slot= 32 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:05:41,372 | INFO | requester | ✅ Generated Request ID=000210 | Src= 1 → Dst=11 | Security_Level=4 | Slot_Required= 4 | Arrival_Slot= 33 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:41,420 | INFO | requester | ✅ Generated Request ID=000211 | Src= 9 → Dst= 6 | Security_Level=1 | Slot_Required= 1 | Arrival_Slot= 33 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:41,650 | INFO | requester | ✅ Generated Request ID=000212 | Src= 2 → Dst=11 | Security_Level=1 | Slot_Required= 1 | Arrival_Slot= 33 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:41,741 | INFO | requester | ✅ Generated Request ID=000213 | Src= 7 → Dst= 4 | Security_Level=1 | Slot_Required= 2 | Arrival_Slot= 33 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:41,823 | INFO | requester | ✅ Generated Request ID=000214 | Src= 0 → Dst= 5 | Security_Level=1 | Slot_Required= 1 | Arrival_Slot= 33 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:42,297 | INFO | requester | ✅ Generated Request ID=000215 | Src= 5 → Dst= 4 | Security_Level=2 | Slot_Required= 3 | Arrival_Slot= 34 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:43,105 | INFO | requester | ✅ Generated Request ID=000216 | Src=10 → Dst= 5 | Security_Level=4 | Slot_Required= 2 | Arrival_Slot= 35 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:05:43,228 | INFO | requester | ✅ Generated Request ID=000217 | Src=10 → Dst= 1 | Security_Level=2 | Slot_Required= 4 | Arrival_Slot= 35 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:43,421 | INFO | requester | ✅ Generated Request ID=000218 | Src=11 → Dst= 6 | Security_Level=3 | Slot_Required= 1 | Arrival_Slot= 35 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:43,451 | INFO | requester | ✅ Generated Request ID=000219 | Src= 0 → Dst=12 | Security_Level=2 | Slot_Required= 3 | Arrival_Slot= 35 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:43,509 | INFO | requester | ✅ Generated Request ID=000220 | Src= 3 → Dst=11 | Security_Level=2 | Slot_Required= 2 | Arrival_Slot= 35 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:44,033 | INFO | requester | ✅ Generated Request ID=000221 | Src= 4 → Dst= 0 | Security_Level=2 | Slot_Required= 5 | Arrival_Slot= 36 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:44,168 | INFO | requester | ✅ Generated Request ID=000222 | Src=13 → Dst=11 | Security_Level=4 | Slot_Required= 2 | Arrival_Slot= 36 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:44,286 | INFO | requester | ✅ Generated Request ID=000223 | Src=13 → Dst=10 | Security_Level=3 | Slot_Required= 2 | Arrival_Slot= 36 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:44,493 | INFO | requester | ✅ Generated Request ID=000224 | Src=10 → Dst= 6 | Security_Level=4 | Slot_Required= 5 | Arrival_Slot= 36 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:44,503 | INFO | requester | ✅ Generated Request ID=000225 | Src= 5 → Dst= 2 | Security_Level=4 | Slot_Required= 1 | Arrival_Slot= 36 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:44,635 | INFO | requester | ✅ Generated Request ID=000226 | Src= 9 → Dst= 1 | Security_Level=4 | Slot_Required= 4 | Arrival_Slot= 36 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:44,740 | INFO | requester | ✅ Generated Request ID=000227 | Src= 1 → Dst=12 | Security_Level=3 | Slot_Required= 1 | Arrival_Slot= 36 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:45,032 | INFO | requester | ✅ Generated Request ID=000228 | Src= 3 → Dst= 4 | Security_Level=2 | Slot_Required= 1 | Arrival_Slot= 37 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:45,058 | INFO | requester | ✅ Generated Request ID=000229 | Src= 0 → Dst= 6 | Security_Level=2 | Slot_Required= 2 | Arrival_Slot= 37 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:45,544 | INFO | requester | ✅ Generated Request ID=000230 | Src= 5 → Dst= 1 | Security_Level=2 | Slot_Required= 4 | Arrival_Slot= 37 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:45,556 | INFO | requester | ✅ Generated Request ID=000231 | Src= 4 → Dst= 9 | Security_Level=4 | Slot_Required= 4 | Arrival_Slot= 37 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:05:45,592 | INFO | requester | ✅ Generated Request ID=000232 | Src= 9 → Dst= 5 | Security_Level=3 | Slot_Required= 4 | Arrival_Slot= 37 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:45,728 | INFO | requester | ✅ Generated Request ID=000233 | Src=13 → Dst= 5 | Security_Level=3 | Slot_Required= 5 | Arrival_Slot= 37 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:45,896 | INFO | requester | ✅ Generated Request ID=000234 | Src= 5 → Dst= 4 | Security_Level=4 | Slot_Required= 3 | Arrival_Slot= 37 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:05:45,942 | INFO | requester | ✅ Generated Request ID=000235 | Src= 9 → Dst=12 | Security_Level=3 | Slot_Required= 2 | Arrival_Slot= 37 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:45,962 | INFO | requester | ✅ Generated Request ID=000236 | Src= 5 → Dst= 7 | Security_Level=3 | Slot_Required= 5 | Arrival_Slot= 37 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:46,298 | INFO | requester | ✅ Generated Request ID=000237 | Src= 0 → Dst=10 | Security_Level=2 | Slot_Required= 4 | Arrival_Slot= 38 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:46,346 | INFO | requester | ✅ Generated Request ID=000238 | Src= 5 → Dst= 4 | Security_Level=4 | Slot_Required= 2 | Arrival_Slot= 38 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:46,486 | INFO | requester | ✅ Generated Request ID=000239 | Src= 7 → Dst= 0 | Security_Level=2 | Slot_Required= 1 | Arrival_Slot= 38 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:46,636 | INFO | requester | ✅ Generated Request ID=000240 | Src= 4 → Dst=11 | Security_Level=2 | Slot_Required= 5 | Arrival_Slot= 38 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:46,723 | INFO | requester | ✅ Generated Request ID=000241 | Src= 0 → Dst=11 | Security_Level=4 | Slot_Required= 5 | Arrival_Slot= 38 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:46,854 | INFO | requester | ✅ Generated Request ID=000242 | Src= 1 → Dst= 4 | Security_Level=4 | Slot_Required= 5 | Arrival_Slot= 38 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:05:46,965 | INFO | requester | ✅ Generated Request ID=000243 | Src= 5 → Dst= 0 | Security_Level=3 | Slot_Required= 1 | Arrival_Slot= 38 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:47,375 | INFO | requester | ✅ Generated Request ID=000244 | Src= 3 → Dst=10 | Security_Level=3 | Slot_Required= 2 | Arrival_Slot= 39 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:47,409 | INFO | requester | ✅ Generated Request ID=000245 | Src= 7 → Dst= 5 | Security_Level=2 | Slot_Required= 1 | Arrival_Slot= 39 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:47,598 | INFO | requester | ✅ Generated Request ID=000246 | Src= 5 → Dst= 3 | Security_Level=3 | Slot_Required= 2 | Arrival_Slot= 39 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:47,639 | INFO | requester | ✅ Generated Request ID=000247 | Src= 9 → Dst=10 | Security_Level=4 | Slot_Required= 1 | Arrival_Slot= 39 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:05:47,715 | INFO | requester | ✅ Generated Request ID=000248 | Src=11 → Dst= 6 | Security_Level=3 | Slot_Required= 1 | Arrival_Slot= 39 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:47,882 | INFO | requester | ✅ Generated Request ID=000249 | Src=11 → Dst= 3 | Security_Level=2 | Slot_Required= 4 | Arrival_Slot= 39 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:47,937 | INFO | requester | ✅ Generated Request ID=000250 | Src= 0 → Dst= 6 | Security_Level=4 | Slot_Required= 2 | Arrival_Slot= 39 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:47,999 | INFO | requester | ✅ Generated Request ID=000251 | Src= 8 → Dst= 4 | Security_Level=3 | Slot_Required= 2 | Arrival_Slot= 40 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:48,214 | INFO | requester | ✅ Generated Request ID=000252 | Src= 4 → Dst=10 | Security_Level=4 | Slot_Required= 1 | Arrival_Slot= 40 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:48,228 | INFO | requester | ✅ Generated Request ID=000253 | Src= 2 → Dst= 9 | Security_Level=4 | Slot_Required= 3 | Arrival_Slot= 40 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:48,320 | INFO | requester | ✅ Generated Request ID=000254 | Src= 0 → Dst=12 | Security_Level=3 | Slot_Required= 4 | Arrival_Slot= 40 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:49,291 | INFO | requester | ✅ Generated Request ID=000255 | Src= 7 → Dst= 9 | Security_Level=2 | Slot_Required= 2 | Arrival_Slot= 41 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:50,128 | INFO | requester | ✅ Generated Request ID=000256 | Src= 7 → Dst=13 | Security_Level=2 | Slot_Required= 1 | Arrival_Slot= 42 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:50,142 | INFO | requester | ✅ Generated Request ID=000257 | Src= 1 → Dst=12 | Security_Level=2 | Slot_Required= 2 | Arrival_Slot= 42 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:50,183 | INFO | requester | ✅ Generated Request ID=000258 | Src= 4 → Dst= 3 | Security_Level=2 | Slot_Required= 1 | Arrival_Slot= 42 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:50,230 | INFO | requester | ✅ Generated Request ID=000259 | Src=11 → Dst= 1 | Security_Level=2 | Slot_Required= 3 | Arrival_Slot= 42 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:50,636 | INFO | requester | ✅ Generated Request ID=000260 | Src= 6 → Dst=11 | Security_Level=2 | Slot_Required= 3 | Arrival_Slot= 42 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:50,960 | INFO | requester | ✅ Generated Request ID=000261 | Src=11 → Dst=12 | Security_Level=1 | Slot_Required= 5 | Arrival_Slot= 42 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:51,277 | INFO | requester | ✅ Generated Request ID=000262 | Src= 6 → Dst=11 | Security_Level=3 | Slot_Required= 3 | Arrival_Slot= 43 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:51,347 | INFO | requester | ✅ Generated Request ID=000263 | Src= 2 → Dst=12 | Security_Level=2 | Slot_Required= 5 | Arrival_Slot= 43 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:51,372 | INFO | requester | ✅ Generated Request ID=000264 | Src= 7 → Dst= 8 | Security_Level=2 | Slot_Required= 2 | Arrival_Slot= 43 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:51,642 | INFO | requester | ✅ Generated Request ID=000265 | Src= 8 → Dst= 4 | Security_Level=3 | Slot_Required= 5 | Arrival_Slot= 43 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:51,824 | INFO | requester | ✅ Generated Request ID=000266 | Src= 8 → Dst=10 | Security_Level=1 | Slot_Required= 4 | Arrival_Slot= 43 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:51,970 | INFO | requester | ✅ Generated Request ID=000267 | Src= 5 → Dst=10 | Security_Level=4 | Slot_Required= 2 | Arrival_Slot= 43 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:52,624 | INFO | requester | ✅ Generated Request ID=000268 | Src=10 → Dst=12 | Security_Level=1 | Slot_Required= 4 | Arrival_Slot= 44 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:52,783 | INFO | requester | ✅ Generated Request ID=000269 | Src= 6 → Dst= 3 | Security_Level=3 | Slot_Required= 4 | Arrival_Slot= 44 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:52,787 | INFO | requester | ✅ Generated Request ID=000270 | Src= 9 → Dst=12 | Security_Level=2 | Slot_Required= 5 | Arrival_Slot= 44 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:53,042 | INFO | requester | ✅ Generated Request ID=000271 | Src= 7 → Dst= 0 | Security_Level=2 | Slot_Required= 4 | Arrival_Slot= 45 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:53,100 | INFO | requester | ✅ Generated Request ID=000272 | Src=12 → Dst= 7 | Security_Level=3 | Slot_Required= 3 | Arrival_Slot= 45 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:53,264 | INFO | requester | ✅ Generated Request ID=000273 | Src= 4 → Dst=11 | Security_Level=4 | Slot_Required= 1 | Arrival_Slot= 45 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:53,683 | INFO | requester | ✅ Generated Request ID=000274 | Src= 2 → Dst= 7 | Security_Level=1 | Slot_Required= 5 | Arrival_Slot= 45 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:53,705 | INFO | requester | ✅ Generated Request ID=000275 | Src= 1 → Dst= 0 | Security_Level=3 | Slot_Required= 1 | Arrival_Slot= 45 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:53,723 | INFO | requester | ✅ Generated Request ID=000276 | Src=11 → Dst= 1 | Security_Level=4 | Slot_Required= 4 | Arrival_Slot= 45 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:05:53,740 | INFO | requester | ✅ Generated Request ID=000277 | Src= 0 → Dst=12 | Security_Level=2 | Slot_Required= 2 | Arrival_Slot= 45 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:53,861 | INFO | requester | ✅ Generated Request ID=000278 | Src=10 → Dst= 2 | Security_Level=3 | Slot_Required= 2 | Arrival_Slot= 45 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:53,914 | INFO | requester | ✅ Generated Request ID=000279 | Src=10 → Dst= 5 | Security_Level=4 | Slot_Required= 5 | Arrival_Slot= 45 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:54,054 | INFO | requester | ✅ Generated Request ID=000280 | Src= 2 → Dst= 0 | Security_Level=2 | Slot_Required= 2 | Arrival_Slot= 46 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:54,248 | INFO | requester | ✅ Generated Request ID=000281 | Src= 1 → Dst= 9 | Security_Level=4 | Slot_Required= 4 | Arrival_Slot= 46 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:54,288 | INFO | requester | ✅ Generated Request ID=000282 | Src= 6 → Dst= 3 | Security_Level=4 | Slot_Required= 2 | Arrival_Slot= 46 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:54,444 | INFO | requester | ✅ Generated Request ID=000283 | Src=13 → Dst= 2 | Security_Level=2 | Slot_Required= 4 | Arrival_Slot= 46 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:54,490 | INFO | requester | ✅ Generated Request ID=000284 | Src= 2 → Dst= 0 | Security_Level=3 | Slot_Required= 3 | Arrival_Slot= 46 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:54,590 | INFO | requester | ✅ Generated Request ID=000285 | Src= 8 → Dst=13 | Security_Level=4 | Slot_Required= 4 | Arrival_Slot= 46 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:05:54,949 | INFO | requester | ✅ Generated Request ID=000286 | Src= 2 → Dst=13 | Security_Level=4 | Slot_Required= 4 | Arrival_Slot= 46 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:55,230 | INFO | requester | ✅ Generated Request ID=000287 | Src= 5 → Dst= 6 | Security_Level=4 | Slot_Required= 5 | Arrival_Slot= 47 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:55,245 | INFO | requester | ✅ Generated Request ID=000288 | Src= 1 → Dst= 6 | Security_Level=4 | Slot_Required= 3 | Arrival_Slot= 47 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:55,327 | INFO | requester | ✅ Generated Request ID=000289 | Src= 6 → Dst=12 | Security_Level=3 | Slot_Required= 5 | Arrival_Slot= 47 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:55,376 | INFO | requester | ✅ Generated Request ID=000290 | Src= 4 → Dst=11 | Security_Level=4 | Slot_Required= 4 | Arrival_Slot= 47 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:55,381 | INFO | requester | ✅ Generated Request ID=000291 | Src= 8 → Dst=10 | Security_Level=4 | Slot_Required= 1 | Arrival_Slot= 47 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:55,603 | INFO | requester | ✅ Generated Request ID=000292 | Src= 3 → Dst= 5 | Security_Level=4 | Slot_Required= 4 | Arrival_Slot= 47 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:05:55,760 | INFO | requester | ✅ Generated Request ID=000293 | Src=12 → Dst=10 | Security_Level=3 | Slot_Required= 3 | Arrival_Slot= 47 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:05:55,811 | INFO | requester | ✅ Generated Request ID=000294 | Src=10 → Dst= 7 | Security_Level=1 | Slot_Required= 3 | Arrival_Slot= 47 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:56,014 | INFO | requester | ✅ Generated Request ID=000295 | Src=12 → Dst= 9 | Security_Level=2 | Slot_Required= 5 | Arrival_Slot= 48 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:56,140 | INFO | requester | ✅ Generated Request ID=000296 | Src=13 → Dst= 7 | Security_Level=1 | Slot_Required= 2 | Arrival_Slot= 48 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:56,228 | INFO | requester | ✅ Generated Request ID=000297 | Src=12 → Dst= 4 | Security_Level=4 | Slot_Required= 4 | Arrival_Slot= 48 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:56,236 | INFO | requester | ✅ Generated Request ID=000298 | Src=10 → Dst=13 | Security_Level=2 | Slot_Required= 1 | Arrival_Slot= 48 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:56,250 | INFO | requester | ✅ Generated Request ID=000299 | Src=12 → Dst= 2 | Security_Level=4 | Slot_Required= 5 | Arrival_Slot= 48 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:56,577 | INFO | requester | ✅ Generated Request ID=000300 | Src= 3 → Dst= 7 | Security_Level=2 | Slot_Required= 1 | Arrival_Slot= 48 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:56,933 | INFO | requester | ✅ Generated Request ID=000301 | Src= 9 → Dst=12 | Security_Level=4 | Slot_Required= 2 | Arrival_Slot= 48 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:57,053 | INFO | requester | ✅ Generated Request ID=000302 | Src= 8 → Dst= 3 | Security_Level=4 | Slot_Required= 3 | Arrival_Slot= 49 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:57,323 | INFO | requester | ✅ Generated Request ID=000303 | Src= 2 → Dst=11 | Security_Level=4 | Slot_Required= 5 | Arrival_Slot= 49 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:57,459 | INFO | requester | ✅ Generated Request ID=000304 | Src= 1 → Dst=11 | Security_Level=4 | Slot_Required= 5 | Arrival_Slot= 49 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:57,483 | INFO | requester | ✅ Generated Request ID=000305 | Src=10 → Dst= 3 | Security_Level=4 | Slot_Required= 5 | Arrival_Slot= 49 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:57,504 | INFO | requester | ✅ Generated Request ID=000306 | Src= 3 → Dst= 2 | Security_Level=2 | Slot_Required= 5 | Arrival_Slot= 49 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:05:57,559 | INFO | requester | ✅ Generated Request ID=000307 | Src= 5 → Dst= 6 | Security_Level=4 | Slot_Required= 5 | Arrival_Slot= 49 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:57,903 | INFO | requester | ✅ Generated Request ID=000308 | Src=11 → Dst=10 | Security_Level=4 | Slot_Required= 3 | Arrival_Slot= 49 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:05:58,142 | INFO | requester | ✅ Generated Request ID=000309 | Src= 8 → Dst= 1 | Security_Level=4 | Slot_Required= 3 | Arrival_Slot=  0 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:05:58,290 | INFO | requester | ✅ Generated Request ID=000310 | Src= 8 → Dst= 5 | Security_Level=1 | Slot_Required= 5 | Arrival_Slot=  0 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:58,462 | INFO | requester | ✅ Generated Request ID=000311 | Src= 6 → Dst= 7 | Security_Level=1 | Slot_Required= 5 | Arrival_Slot=  0 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:58,479 | INFO | requester | ✅ Generated Request ID=000312 | Src= 3 → Dst= 2 | Security_Level=1 | Slot_Required= 5 | Arrival_Slot=  0 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:05:58,503 | INFO | requester | ✅ Generated Request ID=000313 | Src= 9 → Dst= 7 | Security_Level=2 | Slot_Required= 4 | Arrival_Slot=  0 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:58,511 | INFO | requester | ✅ Generated Request ID=000314 | Src= 7 → Dst= 3 | Security_Level=3 | Slot_Required= 5 | Arrival_Slot=  0 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:58,626 | INFO | requester | ✅ Generated Request ID=000315 | Src=11 → Dst= 1 | Security_Level=2 | Slot_Required= 2 | Arrival_Slot=  0 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:58,788 | INFO | requester | ✅ Generated Request ID=000316 | Src= 8 → Dst=10 | Security_Level=3 | Slot_Required= 4 | Arrival_Slot=  0 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:58,827 | INFO | requester | ✅ Generated Request ID=000317 | Src= 0 → Dst= 4 | Security_Level=1 | Slot_Required= 5 | Arrival_Slot=  0 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:58,903 | INFO | requester | ✅ Generated Request ID=000318 | Src= 2 → Dst= 5 | Security_Level=3 | Slot_Required= 5 | Arrival_Slot=  0 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:58,916 | INFO | requester | ✅ Generated Request ID=000319 | Src=12 → Dst=11 | Security_Level=2 | Slot_Required= 3 | Arrival_Slot=  0 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:59,115 | INFO | requester | ✅ Generated Request ID=000320 | Src= 0 → Dst= 6 | Security_Level=1 | Slot_Required= 4 | Arrival_Slot=  1 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:05:59,265 | INFO | requester | ✅ Generated Request ID=000321 | Src=13 → Dst= 5 | Security_Level=2 | Slot_Required= 4 | Arrival_Slot=  1 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:59,546 | INFO | requester | ✅ Generated Request ID=000322 | Src= 0 → Dst= 1 | Security_Level=3 | Slot_Required= 5 | Arrival_Slot=  1 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:59,671 | INFO | requester | ✅ Generated Request ID=000323 | Src= 2 → Dst= 1 | Security_Level=3 | Slot_Required= 5 | Arrival_Slot=  1 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:05:59,831 | INFO | requester | ✅ Generated Request ID=000324 | Src= 6 → Dst= 5 | Security_Level=4 | Slot_Required= 5 | Arrival_Slot=  1 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:05:59,833 | INFO | requester | ✅ Generated Request ID=000325 | Src=12 → Dst= 2 | Security_Level=2 | Slot_Required= 4 | Arrival_Slot=  1 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:05:59,936 | INFO | requester | ✅ Generated Request ID=000326 | Src= 7 → Dst= 6 | Security_Level=4 | Slot_Required= 5 | Arrival_Slot=  1 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:05:59,972 | INFO | requester | ✅ Generated Request ID=000327 | Src= 0 → Dst= 1 | Security_Level=3 | Slot_Required= 3 | Arrival_Slot=  1 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:06:00,177 | INFO | requester | ✅ Generated Request ID=000328 | Src= 8 → Dst= 3 | Security_Level=4 | Slot_Required= 5 | Arrival_Slot=  2 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:06:00,304 | INFO | requester | ✅ Generated Request ID=000329 | Src= 5 → Dst= 6 | Security_Level=3 | Slot_Required= 3 | Arrival_Slot=  2 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:06:00,459 | INFO | requester | ✅ Generated Request ID=000330 | Src= 1 → Dst=13 | Security_Level=2 | Slot_Required= 3 | Arrival_Slot=  2 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:06:00,588 | INFO | requester | ✅ Generated Request ID=000331 | Src= 6 → Dst= 2 | Security_Level=1 | Slot_Required= 4 | Arrival_Slot=  2 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:06:00,612 | INFO | requester | ✅ Generated Request ID=000332 | Src= 6 → Dst= 9 | Security_Level=4 | Slot_Required= 5 | Arrival_Slot=  2 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:06:00,733 | INFO | requester | ✅ Generated Request ID=000333 | Src=10 → Dst= 5 | Security_Level=1 | Slot_Required= 4 | Arrival_Slot=  2 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:06:00,744 | INFO | requester | ✅ Generated Request ID=000334 | Src= 3 → Dst= 1 | Security_Level=3 | Slot_Required= 3 | Arrival_Slot=  2 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:06:00,903 | INFO | requester | ✅ Generated Request ID=000335 | Src= 4 → Dst= 7 | Security_Level=1 | Slot_Required= 1 | Arrival_Slot=  2 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:06:01,050 | INFO | requester | ✅ Generated Request ID=000336 | Src= 8 → Dst=13 | Security_Level=3 | Slot_Required= 3 | Arrival_Slot=  3 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:06:01,071 | INFO | requester | ✅ Generated Request ID=000337 | Src=11 → Dst=12 | Security_Level=4 | Slot_Required= 3 | Arrival_Slot=  3 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:06:01,203 | INFO | requester | ✅ Generated Request ID=000338 | Src= 7 → Dst= 4 | Security_Level=4 | Slot_Required= 2 | Arrival_Slot=  3 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:06:01,253 | INFO | requester | ✅ Generated Request ID=000339 | Src= 6 → Dst= 2 | Security_Level=1 | Slot_Required= 4 | Arrival_Slot=  3 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:06:01,280 | INFO | requester | ✅ Generated Request ID=000340 | Src= 7 → Dst=10 | Security_Level=1 | Slot_Required= 4 | Arrival_Slot=  3 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:06:01,403 | INFO | requester | ✅ Generated Request ID=000341 | Src= 6 → Dst= 2 | Security_Level=1 | Slot_Required= 4 | Arrival_Slot=  3 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:06:01,427 | INFO | requester | ✅ Generated Request ID=000342 | Src= 5 → Dst= 1 | Security_Level=4 | Slot_Required= 5 | Arrival_Slot=  3 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:06:01,431 | INFO | requester | ✅ Generated Request ID=000343 | Src=12 → Dst=13 | Security_Level=4 | Slot_Required= 4 | Arrival_Slot=  3 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:06:01,447 | INFO | requester | ✅ Generated Request ID=000344 | Src= 7 → Dst= 6 | Security_Level=2 | Slot_Required= 1 | Arrival_Slot=  3 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:06:01,477 | INFO | requester | ✅ Generated Request ID=000345 | Src= 9 → Dst= 8 | Security_Level=3 | Slot_Required= 5 | Arrival_Slot=  3 | Update_Count= 1 | Update_Interval=70
+2025-07-05 12:06:01,627 | INFO | requester | ✅ Generated Request ID=000346 | Src= 3 → Dst= 6 | Security_Level=1 | Slot_Required= 2 | Arrival_Slot=  3 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:06:01,882 | INFO | requester | ✅ Generated Request ID=000347 | Src=13 → Dst=10 | Security_Level=2 | Slot_Required= 2 | Arrival_Slot=  3 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:06:01,912 | INFO | requester | ✅ Generated Request ID=000348 | Src= 3 → Dst=11 | Security_Level=3 | Slot_Required= 3 | Arrival_Slot=  3 | Update_Count= 0 | Update_Interval=70
+2025-07-05 12:06:01,989 | INFO | requester | ✅ Generated Request ID=000349 | Src= 1 → Dst= 2 | Security_Level=4 | Slot_Required= 2 | Arrival_Slot=  3 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:06:02,028 | INFO | requester | ✅ Generated Request ID=000350 | Src= 2 → Dst=13 | Security_Level=2 | Slot_Required= 2 | Arrival_Slot=  4 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:06:02,326 | INFO | requester | ✅ Generated Request ID=000351 | Src=11 → Dst= 8 | Security_Level=2 | Slot_Required= 2 | Arrival_Slot=  4 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:06:02,385 | INFO | requester | ✅ Generated Request ID=000352 | Src= 1 → Dst= 7 | Security_Level=4 | Slot_Required= 2 | Arrival_Slot=  4 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:06:02,595 | INFO | requester | ✅ Generated Request ID=000353 | Src= 6 → Dst=12 | Security_Level=4 | Slot_Required= 3 | Arrival_Slot=  4 | Update_Count= 1 | Update_Interval=80
+2025-07-05 12:06:02,605 | INFO | requester | ✅ Generated Request ID=000354 | Src= 8 → Dst= 5 | Security_Level=2 | Slot_Required= 5 | Arrival_Slot=  4 | Update_Count= 0 | Update_Interval=60
+2025-07-05 12:06:02,869 | INFO | requester | ✅ Generated Request ID=000355 | Src= 2 → Dst= 6 | Security_Level=1 | Slot_Required= 4 | Arrival_Slot=  4 | Update_Count= 0 | Update_Interval=50
+2025-07-05 12:06:02,883 | INFO | requester | ✅ Generated Request ID=000356 | Src= 2 → Dst= 7 | Security_Level=1 | Slot_Required= 3 | Arrival_Slot=  4 | Update_Count= 1 | Update_Interval=50
+2025-07-05 12:06:03,130 | INFO | requester | ✅ Generated Request ID=000357 | Src= 2 → Dst= 0 | Security_Level=2 | Slot_Required= 2 | Arrival_Slot=  5 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:06:03,153 | INFO | requester | ✅ Generated Request ID=000358 | Src= 8 → Dst=13 | Security_Level=2 | Slot_Required= 3 | Arrival_Slot=  5 | Update_Count= 1 | Update_Interval=60
+2025-07-05 12:06:03,162 | INFO | requester | ✅ Generated Request ID=000359 | Src= 5 → Dst=12 | Security_Level=4 | Slot_Required= 2 | Arrival_Slot=  5 | Update_Count= 0 | Update_Interval=80
+2025-07-05 12:06:03,205 | INFO | requester | ✅ Generated Request ID=000360 | Src= 4 → Dst=11 | Security_Level=3 | Slot_Required= 3 | Arrival_Slot=  5 | Update_Count= 1 | Update_Interval=70
