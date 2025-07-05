@@ -1,5 +1,6 @@
 # src/core/requester_erlang.py
 
+import copy
 import time
 import random
 import threading
@@ -38,10 +39,10 @@ class RequesterGenerator(threading.Thread):
             try:
                 arrival_interval = self.request_rng.expovariate(settings.LAMBDA)
                 #arrival_interval = random.expovariate(settings.LAMBDA)
-                time.sleep(arrival_interval)
-                # next_arrival = time.perf_counter() + arrival_interval
-                # while time.perf_counter() < next_arrival:
-                #     time.sleep(0.00001)  # yield control
+                #time.sleep(arrival_interval)
+                next_arrival = time.perf_counter() + arrival_interval
+                while time.perf_counter() < next_arrival:
+                    time.sleep(0.00001)  # yield control
 
                 with self.simulation_lock:
                     if not self.simulation[0]:
@@ -60,8 +61,8 @@ class RequesterGenerator(threading.Thread):
                 log_req.info(f"✅ Generated Request ID={request['id']:06d} | Src={request['src']:2d} → Dst={request['dst']:2d} | Security_Level={request['sec_lvl']} | Slot_Required={request['slots']:2d} | Arrival_Slot={request['arr_slot']:3d} | Update_Count={request['upd_cnt']:2d} | Update_Interval={request['upd_int']:2d}")
 
                 with self.provision_request_queue_lock:
-                    self.request_id += 1
-                    self.provision_request_queue.append(request)
+                    #self.provision_request_queue.append(request)
+                    self.provision_request_queue.append(copy.deepcopy(request))
                     
                 with self.requests_counter_lock:
                     self.total_generated_requests[0] += 1

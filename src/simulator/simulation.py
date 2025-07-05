@@ -9,6 +9,7 @@ import threading
 import numpy as np
 import matplotlib.pyplot as plt
 
+from src.utils.logger import setup_logger
 from datetime import datetime
 from collections import deque
 from src.config import settings
@@ -17,6 +18,8 @@ from src.core.network import Network
 from src.core.tdm_matrix import TDMMatrix
 from src.core.allocator import ProvisionRequestAllocatorFF
 from src.core.slot_processor import SlotProcessor
+
+log_simulation = setup_logger('simulation', settings.LOG_FILES["simulation"])
 
 
 def load_request_set():
@@ -29,6 +32,10 @@ def run_simulation():
     open(settings.LOG_FILES["requester"], "w").close()
     open(settings.LOG_FILES["allocator"], "w").close()
     open(settings.LOG_FILES["slot_process"], "w").close()
+    open(settings.LOG_FILES["updater"], "w").close()
+    open(settings.LOG_FILES["start_allocation"], "w").close()
+    open(settings.LOG_FILES["simulation"], "w").close()
+
 
     # Load the request list from JSON file
     request_json_path = "data/request_set.json"
@@ -49,7 +56,7 @@ def run_simulation():
 
         ksr_i = []
         settings.K_PATHS = i+1
-
+        log_simulation.info(f"---------------------------------Simulation for K_PATH={settings.K_PATHS} Started ----------------------------------")
         simulation = [True]   
         simulation_lock = threading.Lock()           
 
@@ -86,7 +93,7 @@ def run_simulation():
         # Class Based Threads
         slot_processor = SlotProcessor(simulation, simulation_lock, global_slot_counter, cycle_count, tdm_matrix, slot_ready_event, slot_done_event, request_times, request_times_lock, update_request_queue, update_request_queue_lock)
         reqeust_generator = RequesterGenerator(simulation, simulation_lock, provision_request_queue, provision_request_queue_lock, global_slot_counter, global_slot_counter_lock, total_generated_requests, requests_counter_lock, request_times, request_times_lock, request_rng, request_list)
-        request_allocator = ProvisionRequestAllocatorFF(simulation, simulation_lock, network, tdm_matrix, provision_request_queue, provision_request_blocked, global_slot_counter, global_slot_counter_lock, total_blocked_requests, requests_counter_lock, request_times, request_times_lock)
+        request_allocator = ProvisionRequestAllocatorFF(simulation, simulation_lock, network, tdm_matrix, provision_request_queue, provision_request_blocked, global_slot_counter, global_slot_counter_lock, total_blocked_requests, requests_counter_lock, request_times, request_times_lock, update_request_queue, update_request_queue_lock)
 
         # Starting the Threads
         slot_processor.start()
@@ -133,15 +140,16 @@ def run_simulation():
                     cycle_count[0] = 0
                 
                 print(f"[TRAFFIC LOAD = {erlang}] [Generated = {total_generated}] [Blocked = {total_blocked}]  [Rate = {settings.LAMBDA:.5}]")
+                log_simulation.info(f"[TRAFFIC LOAD = {erlang}] [Generated = {total_generated}] [Blocked = {total_blocked}]  [Rate = {settings.LAMBDA:.5}]")
                 ksr_i.append((total_generated, total_blocked))
-
+            
         except KeyboardInterrupt:
             print("🛑 Simulation interrupted by user")
         
         with simulation_lock:
             simulation[0] = False
         slot_ready_event.set()
-
+        
         #------------------- THREADS END ---------------#
         slot_processor.join(timeout=2.0)  # FIXED: Added timeout
         reqeust_generator.join(timeout=2.0)
@@ -155,7 +163,7 @@ def run_simulation():
             print("⚠️ RequestAllocator did not terminate gracefully")
         #----------------------------------------------#
         ksr.append(ksr_i)
-      
+        log_simulation.info(f"---------------------------------Simulation for K_PATH={settings.K_PATHS} Ended ----------------------------------")
     print("✅ All things completed successfully now plotting begins...")
     plot_ksr(ksr, erlang_values)
 

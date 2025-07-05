@@ -1,5 +1,6 @@
 # src/core/slot_processor_erlang.py
 
+import copy
 import time
 import threading
 from src.config import settings
@@ -20,7 +21,7 @@ class SlotProcessor(threading.Thread):
         self.tdm_matrix = tdm_matrix
         self.slot_ready_event = slot_ready_event
         self.slot_done_event = slot_done_event
-        self.request_times = request_times
+        self.request_times = request_times 
         self.request_times_lock = request_times_lock
         self.update_request_queue = update_request_queue
         self.update_request_queue_lock = update_request_queue_lock
@@ -33,12 +34,44 @@ class SlotProcessor(threading.Thread):
         update_ids = ", ".join(str(req['id']) for req in request_ended if req['upd_cnt'] > 0)
 
         log_slotter.info(f"[SLOT = {current_slot}] [FREED = {freed_ids}] [ENDED = {ended_ids}] [UPDATE = {update_ids}]")
-        print(f"[SLOT = {current_slot}] [FREED = {freed_ids}] [ENDED = {ended_ids}] [UPDATE = {update_ids}]")
+        #print(f"[SLOT = {current_slot}] [FREED = {freed_ids}] [ENDED = {ended_ids}] [UPDATE = {update_ids}]")
+    
+    # def process_ended_request(self, request_ended, current_slot):
+    #     with self.update_request_queue_lock:
+    #         for request in request_ended:
+    #             if request['upd_cnt'] > 0: 
+    #                 if request['is_upd']:
+    #                     request['upd_cnt'] -= 1
+    #                 else:
+    #                     request['is_upd'] = True
+    #                 #self.update_request_queue.append(request)
+    #                 request['expected_slot'] = (current_slot + request['upd_int']) % settings.NUM_SLOTS
+    #                 self.update_request_queue.append(copy.deepcopy(request))
+
+
+    def process_ended_request(self, request_ended, current_slot):
+        update_list = []
+        for request in request_ended:
+            if request['upd_cnt'] > 0:
+                if request['is_upd']:
+                    request['upd_cnt'] -= 1
+                else:
+                    request['is_upd'] = True
+                request['expected_slot'] = (current_slot + request['upd_int']) % settings.NUM_SLOTS
+                update_list.append(copy.deepcopy(request))  # 🔄 avoid shared state
+        if update_list:
+            with self.update_request_queue_lock:
+                self.update_request_queue.extend(update_list)
+
 
     def run(self):
         print("🚀 Slot Processor started")
         log_slot.info("🚀 Slot Processor started")
-
+        if not self.check:
+            time.sleep(0.01)
+            self.check = True 
+            with self.counter_lock:
+                self.global_slot_counter[0] = 0
         try:
             while True:
                 #time.sleep(1)
@@ -77,18 +110,14 @@ class SlotProcessor(threading.Thread):
             log_slot.error(f"Critical error in SlotProcessor: {e}")
 
     def _process_and_advance_slot(self):
-        if not self.check:
-            time.sleep(0.01)
-            self.check = True 
-            with self.counter_lock:
-                self.global_slot_counter[0] = 0
+
         try:
             with self.counter_lock:
                 current_slot = self.global_slot_counter[0]
                 success, request_freed, request_ended = self.tdm_matrix.reset_slot(current_slot)
 
                 self.log_stats(request_freed, request_ended, current_slot)
-                
+                self.process_ended_request(request_ended, current_slot)                
 
                 if success:
                     with self.request_times_lock:

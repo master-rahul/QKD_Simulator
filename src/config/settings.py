@@ -24,16 +24,19 @@ MIN_SLOTS = 1
 MAX_SLOTS = 5
 MIN_SECURITY = 1
 MAX_SECURITY = 4
-KEY_UPDATE_TIME = {1: 50, 2: 60, 3: 70, 4: 80, 5: 90}
+KEY_UPDATE_TIME = {1: 5, 2: 10, 3: 15, 4: 20, 5: 25}
 MIN_UPDATES = 0
 MAX_UPDATES = 1
 K_PATHS = 5
-SLOT_DURATION = 1
+SLOT_DURATION = 0.05
 LOG_FILES = {
     'slot_processor': 'logs/slot_processor.log',
     'requester': 'logs/requester.log',
     'allocator': 'logs/allocator.log',
-    'slot_process': 'logs/slot_process.log'
+    'slot_process': 'logs/slot_process.log',
+    'updater': 'logs/updater.log',
+    'start_allocation': 'logs/start_allocation.log',
+    'simulation': 'logs/simulation.log'
 }
 CURRENT_ERLANG = 0
 MAX_ERLANG = 260
