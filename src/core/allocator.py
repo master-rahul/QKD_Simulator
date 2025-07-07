@@ -80,7 +80,9 @@ class ProvisionRequestAllocatorFF(threading.Thread):
                 slots_needed = request['slots']
 
                 allocated = False
-                for start_slot in range(settings.NUM_SLOTS):
+                
+                #for start_slot in range(settings.NUM_SLOTS):
+                for start_slot in range(request['expected_slot']-3, request['expected_slot']+3+request['slots']):
                     slot_range = [(start_slot + i) % settings.NUM_SLOTS for i in range(slots_needed)]
 
                     # Avoid overlap with current slot
