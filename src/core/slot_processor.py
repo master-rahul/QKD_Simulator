@@ -48,7 +48,6 @@ class SlotProcessor(threading.Thread):
     #                 request['expected_slot'] = (current_slot + request['upd_int']) % settings.NUM_SLOTS
     #                 self.update_request_queue.append(copy.deepcopy(request))
 
-
     def process_ended_request(self, request_ended, current_slot):
         update_list = []
         for request in request_ended:
@@ -62,7 +61,6 @@ class SlotProcessor(threading.Thread):
         if update_list:
             with self.update_request_queue_lock:
                 self.update_request_queue.extend(update_list)
-
 
     def run(self):
         print("🚀 Slot Processor started")
@@ -117,7 +115,7 @@ class SlotProcessor(threading.Thread):
                 success, request_freed, request_ended = self.tdm_matrix.reset_slot(current_slot)
 
                 self.log_stats(request_freed, request_ended, current_slot)
-                self.process_ended_request(request_ended, current_slot)                
+                #self.process_ended_request(request_ended, current_slot)                
 
                 if success:
                     with self.request_times_lock:

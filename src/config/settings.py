@@ -28,7 +28,7 @@ KEY_UPDATE_TIME = {1: 5, 2: 10, 3: 15, 4: 20, 5: 25}
 MIN_UPDATES = 0
 MAX_UPDATES = 1
 K_PATHS = 5
-SLOT_DURATION = 0.05
+SLOT_DURATION = 0.1
 LOG_FILES = {
     'slot_processor': 'logs/slot_processor.log',
     'requester': 'logs/requester.log',
@@ -36,7 +36,8 @@ LOG_FILES = {
     'slot_process': 'logs/slot_process.log',
     'updater': 'logs/updater.log',
     'start_allocation': 'logs/start_allocation.log',
-    'simulation': 'logs/simulation.log'
+    'simulation': 'logs/simulation.log',
+    'simulation_results' : 'logs/simulation_results.csv'
 }
 CURRENT_ERLANG = 0
 MAX_ERLANG = 260

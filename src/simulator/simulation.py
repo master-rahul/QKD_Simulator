@@ -7,6 +7,7 @@ import pickle
 import random
 import threading
 import numpy as np
+import pandas as pd
 import matplotlib.pyplot as plt
 
 from src.utils.logger import setup_logger
@@ -20,14 +21,13 @@ from src.core.allocator import ProvisionRequestAllocatorFF
 from src.core.slot_processor import SlotProcessor
 
 log_simulation = setup_logger('simulation', settings.LOG_FILES["simulation"])
-
+csv_file_path = "logs/simulation_results.csv"
 
 def load_request_set():
     with open("data/request_set.pkl", "rb") as f:
         return pickle.load(f)
 
 def run_simulation():
-
     open(settings.LOG_FILES["slot_processor"], "w").close()
     open(settings.LOG_FILES["requester"], "w").close()
     open(settings.LOG_FILES["allocator"], "w").close()
@@ -35,6 +35,7 @@ def run_simulation():
     open(settings.LOG_FILES["updater"], "w").close()
     open(settings.LOG_FILES["start_allocation"], "w").close()
     open(settings.LOG_FILES["simulation"], "w").close()
+    open(settings.LOG_FILES["simulation_results"], "w").close()
 
 
     # Load the request list from JSON file
@@ -142,6 +143,13 @@ def run_simulation():
                 print(f"[TRAFFIC LOAD = {erlang}] [Generated = {total_generated}] [Blocked = {total_blocked}]  [Rate = {settings.LAMBDA:.5}]")
                 log_simulation.info(f"[TRAFFIC LOAD = {erlang}] [Generated = {total_generated}] [Blocked = {total_blocked}]  [Rate = {settings.LAMBDA:.5}]")
                 ksr_i.append((total_generated, total_blocked))
+
+
+                with open(settings.LOG_FILES['simulation_results'], mode='a', newline='') as file:
+                    writer = csv.writer(file)
+                    if file.tell() == 0:
+                        writer.writerow(["K_PATHS", "TRAFFIC_LOAD", "LAMBDA", "GENERATED", "BLOCKED"])
+                    writer.writerow([settings.K_PATHS, erlang, f"{settings.LAMBDA:.5f}", total_generated, total_blocked])
             
         except KeyboardInterrupt:
             print("🛑 Simulation interrupted by user")
@@ -166,6 +174,41 @@ def run_simulation():
         log_simulation.info(f"---------------------------------Simulation for K_PATH={settings.K_PATHS} Ended ----------------------------------")
     print("✅ All things completed successfully now plotting begins...")
     plot_ksr(ksr, erlang_values)
+    plot_csv()
+
+
+def plot_csv():
+    #df = pd.read_csv("logs/simulation_results.csv")
+
+    df = pd.read_csv(settings.LOG_FILES['simulation_results'])
+
+    # Group data by K_PATHS (assuming you vary it in your simulation)
+    grouped = df.groupby("K_PATHS")
+
+    plt.figure(figsize=(10, 6))
+
+    # Plot each K_PATHS group
+    for k, group in grouped:
+        traffic = group["TRAFFIC_LOAD"]
+        blocking_rate = (group["BLOCKED"] / group["GENERATED"]) * 100  # In percentage
+        plt.plot(traffic, blocking_rate, marker='o', label=f"K_PATHS = {k}")
+
+    # Styling the plot
+    plt.title("Blocking Probability vs Traffic Load")
+    plt.xlabel("Traffic Load (Erlang)")
+    plt.ylabel("Blocking Probability (%)")
+    plt.grid(True)
+    plt.legend()
+    plt.tight_layout()
+
+    # Show or save the plot
+    timestamp = datetime.now().strftime('%Y-%m-%d_%H-%M')
+    save_path = f"blocking_plot{timestamp}.png"
+    #plt.savefig("blocking_plot.png")  # or plt.show()
+    plt.tight_layout()
+    plt.savefig(save_path, dpi=300, bbox_inches='tight')
+    print(f"📊 BP plot saved to {save_path}")
+
 
 
 def plot_ksr(ksr_data, erlang_values=None):

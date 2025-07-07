@@ -110,7 +110,7 @@ class ProvisionRequestAllocatorFF(threading.Thread):
                         break
 
                 if not allocated:
-                    log_alloc.warning(f"UR: {request['id']:06d} ❌ BLOCKED   | Src: {request['src']:2d} → Dst: {request['dst']:2d} | Slots: {slots_needed:2d} | Wvl: {wavelength:1d}")
+                    log_alloc.info(f"UR: {request['id']:06d} ❌ BLOCKED   | Src: {request['src']:2d} → Dst: {request['dst']:2d} | Slots: {slots_needed:2d} | Wvl: {wavelength:1d}")
                     with self.queue_lock:
                         self.provision_request_blocked.append(request)
 
@@ -156,7 +156,7 @@ class ProvisionRequestAllocatorFF(threading.Thread):
                         break
 
                 if not allocated:
-                    log_alloc.warning(f"PR: {request['id']:06d} ❌ BLOCKED   | Src: {request['src']:2d} → Dst: {request['dst']:2d} | Slots: {request['slots']:2d}")
+                    log_alloc.info(f"PR: {request['id']:06d} ❌ BLOCKED   | Src: {request['src']:2d} → Dst: {request['dst']:2d} | Slots: {request['slots']:2d}")
                     with self.queue_lock:
                         self.provision_request_blocked.append(request)
                     
