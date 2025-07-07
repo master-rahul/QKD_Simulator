@@ -49,6 +49,7 @@ def run_simulation():
         request_list = json.load(f)
     # ---------------------------------------------------------------
     ksr = []
+    kud = []
     erlang_values = list(range(20, settings.MAX_ERLANG, 20))
     
     for i in range(5):
@@ -57,6 +58,8 @@ def run_simulation():
         request_rng = random.Random(seed_value)
 
         ksr_i = []
+        kud_i = []
+
         settings.K_PATHS = i+1
         log_simulation.info(f"---------------------------------Simulation for K_PATH={settings.K_PATHS} Started ----------------------------------")
         simulation = [True]   
@@ -89,6 +92,9 @@ def run_simulation():
         total_blocked_requests = [0]
         requests_counter_lock = threading.Lock()
 
+        total_update_delay = [0]
+        update_delay_lock = threading.Lock()
+
         total_initial_request = [0]
         total_blocked_initial_request = [0]
         initial_request_counter_lock = threading.Lock()
@@ -97,13 +103,14 @@ def run_simulation():
         total_blocked_update_request = [0]
         update_request_counter_lock = threading.Lock()
 
+
         network = Network() # Creating the Network 
         tdm_matrix = TDMMatrix(network.unique_links, global_slot_counter)   # Initializing the TDM Matrix
 
         # Class Based Threads
         
         reqeust_generator = RequesterGenerator(simulation, simulation_lock, provision_request_queue, provision_request_queue_lock, global_slot_counter, global_slot_counter_lock, total_generated_requests, requests_counter_lock, request_times, request_times_lock, request_rng, request_list)
-        request_allocator = ProvisionRequestAllocatorFF(simulation, simulation_lock, network, tdm_matrix, provision_request_queue, provision_request_blocked, global_slot_counter, global_slot_counter_lock, total_blocked_requests, requests_counter_lock, request_times, request_times_lock, update_request_queue, update_request_queue_lock)
+        request_allocator = ProvisionRequestAllocatorFF(simulation, simulation_lock, network, tdm_matrix, provision_request_queue, provision_request_blocked, global_slot_counter, global_slot_counter_lock, total_blocked_requests, requests_counter_lock, request_times, request_times_lock, update_request_queue, update_request_queue_lock, total_update_delay, update_delay_lock)
         slot_processor = SlotProcessor(simulation, simulation_lock, global_slot_counter, cycle_count, tdm_matrix, slot_ready_event, slot_done_event, request_times, request_times_lock, update_request_queue, update_request_queue_lock)
         # Starting the Threads
         
@@ -114,6 +121,8 @@ def run_simulation():
 
         total_generated = 0
         total_blocked = 0
+
+        update_delay = 0
         
         try:
         
@@ -134,6 +143,9 @@ def run_simulation():
                 with requests_counter_lock:
                     total_generated = total_generated_requests[0]
                     total_blocked = total_blocked_requests[0]
+                
+                with update_delay_lock:
+                    update_delay = total_update_delay[0]
                 
                 # Resetting the Cycle Counter
                 with cycle_count_lock:

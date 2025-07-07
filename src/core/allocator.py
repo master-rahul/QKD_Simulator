@@ -10,7 +10,7 @@ log_update = setup_logger("updater", settings.LOG_FILES["updater"])
 log_start_alloc = setup_logger("start_allocation", settings.LOG_FILES["start_allocation"])
 
 class ProvisionRequestAllocatorFF(threading.Thread):
-    def __init__(self, simulation, simulation_lock, network, tdm_matrix, provisional_request_queue, provision_request_blocked, global_slot_counter, global_slot_counter_lock, total_blocked_requests, requests_counter_lock, request_times, requests_times_lock, update_request_queue, update_request_queue_lock):
+    def __init__(self, simulation, simulation_lock, network, tdm_matrix, provisional_request_queue, provision_request_blocked, global_slot_counter, global_slot_counter_lock, total_blocked_requests, requests_counter_lock, request_times, requests_times_lock, update_request_queue, update_request_queue_lock, total_update_delay, update_delay_lock):
         super().__init__(daemon=True)
         self.simulation = simulation
         self.simulation_lock = simulation_lock
@@ -27,18 +27,43 @@ class ProvisionRequestAllocatorFF(threading.Thread):
         self.requests_counter_lock = requests_counter_lock
         self.update_request_queue = update_request_queue
         self.update_request_queue_lock = update_request_queue_lock
+        self.total_update_delay = 0
+        self.update_delay_lock = update_delay_lock
 
 
     def filter_out_long_paths(self, k_paths):
         filtered_k_paths = [p for p in k_paths if len(p) <= 100]
         return filtered_k_paths
     
+    # def insert_from_update_queue(self, current_slot):
+    #     ready_requests = []
+
+    #     with self.update_request_queue_lock:
+    #         for request in list(self.update_request_queue):
+    #             slot = request.get('expected_slot')
+    #             if current_slot - settings.UPDATE_TIME_WINDOW <=  slot and slot <= current_slot + settings.UPDATE_TIME_WINDOW:
+    #                 self.update_request_queue.remove(request)
+    #                 request['arr_slot'] = current_slot
+    #                 ready_requests.append(request)
+
+    #     if ready_requests:
+    #         with self.queue_lock:
+    #             self.provisional_request_queue.extend(ready_requests)
+            
+    #         moved_to_provision_ids = ", ".join(str(f"[ID : {req['id']:06d}, Expected Slot : {req['expected_slot']:03d}]") for req in ready_requests)
+    #         log_update.info(f"[SLOT = {current_slot}] ♻️ : Request IDs :{moved_to_provision_ids} ")
+
     def insert_from_update_queue(self, current_slot):
         ready_requests = []
 
         with self.update_request_queue_lock:
             for request in list(self.update_request_queue):
-                if request.get('expected_slot') == current_slot:
+                slot = request.get('expected_slot')
+                
+                # Insert if the request should start being considered
+                if current_slot >= (slot - settings.UPDATE_TIME_WINDOW) % settings.NUM_SLOTS \
+                and current_slot <= (slot + settings.UPDATE_TIME_WINDOW) % settings.NUM_SLOTS:
+                    
                     self.update_request_queue.remove(request)
                     request['arr_slot'] = current_slot
                     ready_requests.append(request)
@@ -46,9 +71,12 @@ class ProvisionRequestAllocatorFF(threading.Thread):
         if ready_requests:
             with self.queue_lock:
                 self.provisional_request_queue.extend(ready_requests)
-            
-            moved_to_provision_ids = ", ".join(str(f"[ID : {req['id']:06d}, Expected Slot : {req['expected_slot']:03d}]") for req in ready_requests)
-            log_update.info(f"[SLOT = {current_slot}] ♻️ : Request IDs :{moved_to_provision_ids} ")
+
+            moved_to_provision_ids = ", ".join(
+                str(f"[ID : {req['id']:06d}, Expected Slot : {req['expected_slot']:03d}]") 
+                for req in ready_requests
+            )
+            log_update.info(f"[SLOT = {current_slot}] ♻️ : Request IDs :{moved_to_provision_ids}")
 
     def sort_update_request(self):
         pass
@@ -79,19 +107,24 @@ class ProvisionRequestAllocatorFF(threading.Thread):
                 path = request['path']      
                 slots_needed = request['slots']
 
+                expected_slot = request['expected_slot']
+                update_time_window = settings.UPDATE_TIME_WINDOW
                 allocated = False
-                
-                #for start_slot in range(settings.NUM_SLOTS):
-                for start_slot in range(request['expected_slot']-3, request['expected_slot']+3+request['slots']):
-                    slot_range = [(start_slot + i) % settings.NUM_SLOTS for i in range(slots_needed)]
 
-                    # Avoid overlap with current slot
+                for i in range(2 * update_time_window + 1):
+                    start_slot = (expected_slot - update_time_window + i) % settings.NUM_SLOTS
+                    slot_range = [(start_slot + j) % settings.NUM_SLOTS for j in range(slots_needed)]
+
                     if current_slot in slot_range:
                         continue
+
                     for wavelength in range(settings.NUM_WAVELENGTHS):
                         if self.tdm_matrix.check_and_allocate_slots(path, wavelength, slot_range, request, current_slot):
                             allocated = True
                             log_alloc.info(f"UR: {request['id']:06d} 🔁 ALLOCATED | Src: {request['src']:2d} → Dst: {request['dst']:2d} | Slots: {slots_needed:2d} | Wvl: {wavelength:1d} | SlotRange: {str(slot_range):<20}")
+                            # Correctly compute KUD here
+                            with self.update_delay_lock:
+                                self.total_update_delay += abs(slot_range[0] - expected_slot)
                             break
                     if allocated:
                         break
