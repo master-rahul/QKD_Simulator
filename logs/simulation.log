@@ -1,70 +1,14 @@
-2025-07-07 10:22:26,339 | INFO | simulation | ---------------------------------Simulation for K_PATH=1 Started ----------------------------------
-2025-07-07 10:22:31,374 | INFO | simulation | [TRAFFIC LOAD = 20] [Generated = 306] [Blocked = 0]  [Rate = 66.667]
-2025-07-07 10:22:36,544 | INFO | simulation | [TRAFFIC LOAD = 40] [Generated = 883] [Blocked = 47]  [Rate = 133.33]
-2025-07-07 10:22:41,727 | INFO | simulation | [TRAFFIC LOAD = 60] [Generated = 1671] [Blocked = 211]  [Rate = 200.0]
-2025-07-07 10:22:46,871 | INFO | simulation | [TRAFFIC LOAD = 80] [Generated = 2568] [Blocked = 423]  [Rate = 266.67]
-2025-07-07 10:22:52,144 | INFO | simulation | [TRAFFIC LOAD = 100] [Generated = 3545] [Blocked = 702]  [Rate = 333.33]
-2025-07-07 10:22:57,402 | INFO | simulation | [TRAFFIC LOAD = 120] [Generated = 4580] [Blocked = 1020]  [Rate = 400.0]
-2025-07-07 10:23:02,621 | INFO | simulation | [TRAFFIC LOAD = 140] [Generated = 5628] [Blocked = 1338]  [Rate = 466.67]
-2025-07-07 10:23:07,892 | INFO | simulation | [TRAFFIC LOAD = 160] [Generated = 6725] [Blocked = 1664]  [Rate = 533.33]
-2025-07-07 10:23:13,169 | INFO | simulation | [TRAFFIC LOAD = 180] [Generated = 7832] [Blocked = 2037]  [Rate = 600.0]
-2025-07-07 10:23:18,459 | INFO | simulation | [TRAFFIC LOAD = 200] [Generated = 8942] [Blocked = 2384]  [Rate = 666.67]
-2025-07-07 10:23:23,724 | INFO | simulation | [TRAFFIC LOAD = 220] [Generated = 10037] [Blocked = 2748]  [Rate = 733.33]
-2025-07-07 10:23:28,992 | INFO | simulation | [TRAFFIC LOAD = 240] [Generated = 11164] [Blocked = 3106]  [Rate = 800.0]
-2025-07-07 10:23:29,083 | INFO | simulation | ---------------------------------Simulation for K_PATH=1 Ended ----------------------------------
-2025-07-07 10:23:29,083 | INFO | simulation | ---------------------------------Simulation for K_PATH=2 Started ----------------------------------
-2025-07-07 10:23:34,085 | INFO | simulation | [TRAFFIC LOAD = 20] [Generated = 302] [Blocked = 0]  [Rate = 66.667]
-2025-07-07 10:23:39,217 | INFO | simulation | [TRAFFIC LOAD = 40] [Generated = 874] [Blocked = 37]  [Rate = 133.33]
-2025-07-07 10:23:44,417 | INFO | simulation | [TRAFFIC LOAD = 60] [Generated = 1658] [Blocked = 188]  [Rate = 200.0]
-2025-07-07 10:23:49,619 | INFO | simulation | [TRAFFIC LOAD = 80] [Generated = 2535] [Blocked = 387]  [Rate = 266.67]
-2025-07-07 10:23:54,835 | INFO | simulation | [TRAFFIC LOAD = 100] [Generated = 3466] [Blocked = 641]  [Rate = 333.33]
-2025-07-07 10:24:00,108 | INFO | simulation | [TRAFFIC LOAD = 120] [Generated = 4470] [Blocked = 927]  [Rate = 400.0]
-2025-07-07 10:24:05,377 | INFO | simulation | [TRAFFIC LOAD = 140] [Generated = 5523] [Blocked = 1237]  [Rate = 466.67]
-2025-07-07 10:24:10,679 | INFO | simulation | [TRAFFIC LOAD = 160] [Generated = 6601] [Blocked = 1545]  [Rate = 533.33]
-2025-07-07 10:24:15,927 | INFO | simulation | [TRAFFIC LOAD = 180] [Generated = 7689] [Blocked = 1888]  [Rate = 600.0]
-2025-07-07 10:24:21,214 | INFO | simulation | [TRAFFIC LOAD = 200] [Generated = 8784] [Blocked = 2233]  [Rate = 666.67]
-2025-07-07 10:24:26,541 | INFO | simulation | [TRAFFIC LOAD = 220] [Generated = 9870] [Blocked = 2585]  [Rate = 733.33]
-2025-07-07 10:24:31,786 | INFO | simulation | [TRAFFIC LOAD = 240] [Generated = 10967] [Blocked = 2925]  [Rate = 800.0]
-2025-07-07 10:24:31,891 | INFO | simulation | ---------------------------------Simulation for K_PATH=2 Ended ----------------------------------
-2025-07-07 10:24:31,891 | INFO | simulation | ---------------------------------Simulation for K_PATH=3 Started ----------------------------------
-2025-07-07 10:24:36,865 | INFO | simulation | [TRAFFIC LOAD = 20] [Generated = 301] [Blocked = 0]  [Rate = 66.667]
-2025-07-07 10:24:42,007 | INFO | simulation | [TRAFFIC LOAD = 40] [Generated = 871] [Blocked = 36]  [Rate = 133.33]
-2025-07-07 10:24:47,187 | INFO | simulation | [TRAFFIC LOAD = 60] [Generated = 1649] [Blocked = 188]  [Rate = 200.0]
-2025-07-07 10:24:52,412 | INFO | simulation | [TRAFFIC LOAD = 80] [Generated = 2540] [Blocked = 392]  [Rate = 266.67]
-2025-07-07 10:24:57,641 | INFO | simulation | [TRAFFIC LOAD = 100] [Generated = 3490] [Blocked = 649]  [Rate = 333.33]
-2025-07-07 10:25:02,855 | INFO | simulation | [TRAFFIC LOAD = 120] [Generated = 4490] [Blocked = 957]  [Rate = 400.0]
-2025-07-07 10:25:08,119 | INFO | simulation | [TRAFFIC LOAD = 140] [Generated = 5526] [Blocked = 1270]  [Rate = 466.67]
-2025-07-07 10:25:13,384 | INFO | simulation | [TRAFFIC LOAD = 160] [Generated = 6587] [Blocked = 1572]  [Rate = 533.33]
-2025-07-07 10:25:18,656 | INFO | simulation | [TRAFFIC LOAD = 180] [Generated = 7641] [Blocked = 1900]  [Rate = 600.0]
-2025-07-07 10:25:23,974 | INFO | simulation | [TRAFFIC LOAD = 200] [Generated = 8712] [Blocked = 2230]  [Rate = 666.67]
-2025-07-07 10:25:29,262 | INFO | simulation | [TRAFFIC LOAD = 220] [Generated = 9761] [Blocked = 2559]  [Rate = 733.33]
-2025-07-07 10:25:34,556 | INFO | simulation | [TRAFFIC LOAD = 240] [Generated = 10798] [Blocked = 2873]  [Rate = 800.0]
-2025-07-07 10:25:34,658 | INFO | simulation | ---------------------------------Simulation for K_PATH=3 Ended ----------------------------------
-2025-07-07 10:25:34,658 | INFO | simulation | ---------------------------------Simulation for K_PATH=4 Started ----------------------------------
-2025-07-07 10:25:39,672 | INFO | simulation | [TRAFFIC LOAD = 20] [Generated = 303] [Blocked = 0]  [Rate = 66.667]
-2025-07-07 10:25:44,828 | INFO | simulation | [TRAFFIC LOAD = 40] [Generated = 874] [Blocked = 36]  [Rate = 133.33]
-2025-07-07 10:25:50,043 | INFO | simulation | [TRAFFIC LOAD = 60] [Generated = 1617] [Blocked = 176]  [Rate = 200.0]
-2025-07-07 10:25:55,270 | INFO | simulation | [TRAFFIC LOAD = 80] [Generated = 2488] [Blocked = 380]  [Rate = 266.67]
-2025-07-07 10:26:00,519 | INFO | simulation | [TRAFFIC LOAD = 100] [Generated = 3428] [Blocked = 643]  [Rate = 333.33]
-2025-07-07 10:26:05,750 | INFO | simulation | [TRAFFIC LOAD = 120] [Generated = 4429] [Blocked = 936]  [Rate = 400.0]
-2025-07-07 10:26:10,989 | INFO | simulation | [TRAFFIC LOAD = 140] [Generated = 5450] [Blocked = 1235]  [Rate = 466.67]
-2025-07-07 10:26:16,293 | INFO | simulation | [TRAFFIC LOAD = 160] [Generated = 6507] [Blocked = 1555]  [Rate = 533.33]
-2025-07-07 10:26:21,578 | INFO | simulation | [TRAFFIC LOAD = 180] [Generated = 7573] [Blocked = 1889]  [Rate = 600.0]
-2025-07-07 10:26:26,828 | INFO | simulation | [TRAFFIC LOAD = 200] [Generated = 8632] [Blocked = 2223]  [Rate = 666.67]
-2025-07-07 10:26:32,130 | INFO | simulation | [TRAFFIC LOAD = 220] [Generated = 9693] [Blocked = 2567]  [Rate = 733.33]
-2025-07-07 10:26:37,401 | INFO | simulation | [TRAFFIC LOAD = 240] [Generated = 10758] [Blocked = 2899]  [Rate = 800.0]
-2025-07-07 10:26:37,502 | INFO | simulation | ---------------------------------Simulation for K_PATH=4 Ended ----------------------------------
-2025-07-07 10:26:37,502 | INFO | simulation | ---------------------------------Simulation for K_PATH=5 Started ----------------------------------
-2025-07-07 10:26:42,508 | INFO | simulation | [TRAFFIC LOAD = 20] [Generated = 302] [Blocked = 0]  [Rate = 66.667]
-2025-07-07 10:26:47,661 | INFO | simulation | [TRAFFIC LOAD = 40] [Generated = 868] [Blocked = 29]  [Rate = 133.33]
-2025-07-07 10:26:52,870 | INFO | simulation | [TRAFFIC LOAD = 60] [Generated = 1619] [Blocked = 170]  [Rate = 200.0]
-2025-07-07 10:26:58,078 | INFO | simulation | [TRAFFIC LOAD = 80] [Generated = 2487] [Blocked = 380]  [Rate = 266.67]
-2025-07-07 10:27:03,370 | INFO | simulation | [TRAFFIC LOAD = 100] [Generated = 3427] [Blocked = 636]  [Rate = 333.33]
-2025-07-07 10:27:08,601 | INFO | simulation | [TRAFFIC LOAD = 120] [Generated = 4415] [Blocked = 924]  [Rate = 400.0]
-2025-07-07 10:27:13,891 | INFO | simulation | [TRAFFIC LOAD = 140] [Generated = 5423] [Blocked = 1207]  [Rate = 466.67]
-2025-07-07 10:27:19,150 | INFO | simulation | [TRAFFIC LOAD = 160] [Generated = 6445] [Blocked = 1506]  [Rate = 533.33]
-2025-07-07 10:27:24,466 | INFO | simulation | [TRAFFIC LOAD = 180] [Generated = 7498] [Blocked = 1838]  [Rate = 600.0]
-2025-07-07 10:27:29,735 | INFO | simulation | [TRAFFIC LOAD = 200] [Generated = 8557] [Blocked = 2166]  [Rate = 666.67]
-2025-07-07 10:27:35,012 | INFO | simulation | [TRAFFIC LOAD = 220] [Generated = 9598] [Blocked = 2502]  [Rate = 733.33]
-2025-07-07 10:27:40,306 | INFO | simulation | [TRAFFIC LOAD = 240] [Generated = 10644] [Blocked = 2819]  [Rate = 800.0]
-2025-07-07 10:27:40,411 | INFO | simulation | ---------------------------------Simulation for K_PATH=5 Ended ----------------------------------
+2025-07-07 17:44:08,108 | INFO | simulation | ---------------------------------Simulation for K_PATH=1 Started ----------------------------------
+2025-07-07 17:44:13,060 | INFO | simulation | [TRAFFIC LOAD = 20] [Generated = 110] [Blocked = 0]  [Rate = 22]
+2025-07-07 17:44:18,123 | INFO | simulation | [TRAFFIC LOAD = 40] [Generated = 309] [Blocked = 0]  [Rate = 44]
+2025-07-07 17:44:23,194 | INFO | simulation | [TRAFFIC LOAD = 60] [Generated = 631] [Blocked = 30]  [Rate = 66]
+2025-07-07 17:44:28,329 | INFO | simulation | [TRAFFIC LOAD = 80] [Generated = 1017] [Blocked = 138]  [Rate = 88]
+2025-07-07 17:44:29,357 | INFO | simulation | ---------------------------------Simulation for K_PATH=1 Ended ----------------------------------
+2025-07-07 17:44:29,357 | INFO | simulation | ---------------------------------Simulation for K_PATH=2 Started ----------------------------------
+2025-07-07 17:44:29,575 | INFO | simulation | ---------------------------------Simulation for K_PATH=2 Ended ----------------------------------
+2025-07-07 17:44:29,575 | INFO | simulation | ---------------------------------Simulation for K_PATH=3 Started ----------------------------------
+2025-07-07 17:44:29,712 | INFO | simulation | ---------------------------------Simulation for K_PATH=3 Ended ----------------------------------
+2025-07-07 17:44:29,712 | INFO | simulation | ---------------------------------Simulation for K_PATH=4 Started ----------------------------------
+2025-07-07 17:44:29,849 | INFO | simulation | ---------------------------------Simulation for K_PATH=4 Ended ----------------------------------
+2025-07-07 17:44:29,849 | INFO | simulation | ---------------------------------Simulation for K_PATH=5 Started ----------------------------------
+2025-07-07 17:44:29,986 | INFO | simulation | ---------------------------------Simulation for K_PATH=5 Ended ----------------------------------

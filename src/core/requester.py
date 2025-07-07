@@ -1,4 +1,4 @@
-# src/core/requester_erlang.py
+# src/core/requester.py
 
 import copy
 import time
@@ -37,6 +37,8 @@ class RequesterGenerator(threading.Thread):
                 if not self.simulation[0]:
                     break
             try:
+                while settings.LAMBDA == 0:
+                    time.sleep(0.0001)
                 arrival_interval = self.request_rng.expovariate(settings.LAMBDA)
                 #arrival_interval = random.expovariate(settings.LAMBDA)
                 #time.sleep(arrival_interval)

@@ -35,18 +35,7 @@ class SlotProcessor(threading.Thread):
 
         log_slotter.info(f"[SLOT = {current_slot}] [FREED = {freed_ids}] [ENDED = {ended_ids}] [UPDATE = {update_ids}]")
         #print(f"[SLOT = {current_slot}] [FREED = {freed_ids}] [ENDED = {ended_ids}] [UPDATE = {update_ids}]")
-    
-    # def process_ended_request(self, request_ended, current_slot):
-    #     with self.update_request_queue_lock:
-    #         for request in request_ended:
-    #             if request['upd_cnt'] > 0: 
-    #                 if request['is_upd']:
-    #                     request['upd_cnt'] -= 1
-    #                 else:
-    #                     request['is_upd'] = True
-    #                 #self.update_request_queue.append(request)
-    #                 request['expected_slot'] = (current_slot + request['upd_int']) % settings.NUM_SLOTS
-    #                 self.update_request_queue.append(copy.deepcopy(request))
+        
 
     def process_ended_request(self, request_ended, current_slot):
         update_list = []
@@ -99,7 +88,8 @@ class SlotProcessor(threading.Thread):
                 if remaining_time > 0:
                     time.sleep(remaining_time)
                 else:
-                    print("SLOT took more time than [SLOT PROCESSING TIME]")
+                    pass
+                    #print("SLOT took more time than [SLOT PROCESSING TIME]")
                 
                 
 
@@ -115,7 +105,7 @@ class SlotProcessor(threading.Thread):
                 success, request_freed, request_ended = self.tdm_matrix.reset_slot(current_slot)
 
                 self.log_stats(request_freed, request_ended, current_slot)
-                #self.process_ended_request(request_ended, current_slot)                
+                self.process_ended_request(request_ended, current_slot)                
 
                 if success:
                     with self.request_times_lock:

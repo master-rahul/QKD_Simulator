@@ -17,6 +17,7 @@ from src.config import settings
 from src.core.requester import RequesterGenerator
 from src.core.network import Network
 from src.core.tdm_matrix import TDMMatrix
+#from src.core.allocator import ProvisionRequestAllocatorFF
 from src.core.allocator import ProvisionRequestAllocatorFF
 from src.core.slot_processor import SlotProcessor
 
@@ -51,7 +52,8 @@ def run_simulation():
     erlang_values = list(range(20, settings.MAX_ERLANG, 20))
     
     for i in range(5):
-       
+        settings.CURRENT_ERLANG = 0
+        settings.LAMBDA = 0
         seed_value = 42  # or any fixed number
         request_rng = random.Random(seed_value)
 
@@ -88,6 +90,14 @@ def run_simulation():
         total_blocked_requests = [0]
         requests_counter_lock = threading.Lock()
 
+        total_initial_request = [0]
+        total_blocked_initial_request = [0]
+        initial_request_counter_lock = threading.Lock()
+
+        total_update_request = [0]
+        total_blocked_update_request = [0]
+        update_request_counter_lock = threading.Lock()
+
         network = Network() # Creating the Network 
         tdm_matrix = TDMMatrix(network.unique_links, global_slot_counter)   # Initializing the TDM Matrix
 
@@ -107,6 +117,7 @@ def run_simulation():
         try:
         
             for traffic_load in range(20, 260, 20):
+               
                 settings.CURRENT_ERLANG = traffic_load
                 
                 erlang = traffic_load
@@ -119,11 +130,11 @@ def run_simulation():
                 slot_time = settings.SLOT_DURATION
 
                 # Estimate Average Holding Time H
-                avg_slots = (min_slots_required + max_slots_required) / 2
+                avg_slots = ((min_slots_required + max_slots_required) / 2)  * max_updates_required 
                 holding_time = avg_slots *  slot_time  # in seconds
 
                 # Compute λ to match target Erlang
-                settings.LAMBDA = erlang / holding_time
+                settings.LAMBDA = int(erlang / holding_time)
                 
                 for slot in range((settings.MAX_CYCLES * settings.NUM_SLOTS)):
                     # making the slot available to process
@@ -140,8 +151,8 @@ def run_simulation():
                 with cycle_count_lock:
                     cycle_count[0] = 0
                 
-                print(f"[TRAFFIC LOAD = {erlang}] [Generated = {total_generated}] [Blocked = {total_blocked}]  [Rate = {settings.LAMBDA:.5}]")
-                log_simulation.info(f"[TRAFFIC LOAD = {erlang}] [Generated = {total_generated}] [Blocked = {total_blocked}]  [Rate = {settings.LAMBDA:.5}]")
+                print(f"[TRAFFIC LOAD = {erlang}] [Generated = {total_generated}] [Blocked = {total_blocked}]  [Rate = {settings.LAMBDA}]")
+                log_simulation.info(f"[TRAFFIC LOAD = {erlang}] [Generated = {total_generated}] [Blocked = {total_blocked}]  [Rate = {settings.LAMBDA}]")
                 ksr_i.append((total_generated, total_blocked))
 
 
@@ -149,7 +160,7 @@ def run_simulation():
                     writer = csv.writer(file)
                     if file.tell() == 0:
                         writer.writerow(["K_PATHS", "TRAFFIC_LOAD", "LAMBDA", "GENERATED", "BLOCKED"])
-                    writer.writerow([settings.K_PATHS, erlang, f"{settings.LAMBDA:.5f}", total_generated, total_blocked])
+                    writer.writerow([settings.K_PATHS, erlang, f"{settings.LAMBDA}", total_generated, total_blocked])
             
         except KeyboardInterrupt:
             print("🛑 Simulation interrupted by user")
@@ -159,9 +170,9 @@ def run_simulation():
         slot_ready_event.set()
         
         #------------------- THREADS END ---------------#
-        slot_processor.join(timeout=2.0)  # FIXED: Added timeout
-        reqeust_generator.join(timeout=2.0)
-        request_allocator.join(timeout=2.0)
+        slot_processor.join(timeout=5.0)  # FIXED: Added timeout
+        reqeust_generator.join(timeout=5.0)
+        request_allocator.join(timeout=5.0)
 
         if slot_processor.is_alive():
             print("⚠️ SlotProcessor did not terminate gracefully")

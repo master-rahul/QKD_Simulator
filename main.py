@@ -8,7 +8,6 @@ import json
 from src.config import settings
 from src.simulator.simulation import run_simulation
 
-
 def create_request_set(filename="data/request_set.json", num_requests=100000):
     os.makedirs("data", exist_ok=True)
 

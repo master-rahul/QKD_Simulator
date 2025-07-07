@@ -36,7 +36,6 @@ class ProvisionRequestAllocatorFF(threading.Thread):
     def insert_from_update_queue(self, current_slot):
         ready_requests = []
 
-        # Collect eligible update requests
         with self.update_request_queue_lock:
             for request in list(self.update_request_queue):
                 if request.get('expected_slot') == current_slot:
@@ -44,21 +43,12 @@ class ProvisionRequestAllocatorFF(threading.Thread):
                     request['arr_slot'] = current_slot
                     ready_requests.append(request)
 
-        # Bulk insert into provisioning queue
         if ready_requests:
             with self.queue_lock:
                 self.provisional_request_queue.extend(ready_requests)
-
-            # Log details for each inserted request
             
             moved_to_provision_ids = ", ".join(str(f"[ID : {req['id']:06d}, Expected Slot : {req['expected_slot']:03d}]") for req in ready_requests)
             log_update.info(f"[SLOT = {current_slot}] ♻️ : Request IDs :{moved_to_provision_ids} ")
-            # for req in ready_requests:
-            #     log_update.info(
-            #         f"♻️ UPDATE Request ID={request['id']:06d} | Src={request['src']:2d} → Dst={request['dst']:2d} | "
-            #         f"Slots={request['slots']:2d} | UpdCnt={request['upd_cnt']:2d} | UpdInt={request['upd_int']:2d} | "
-            #         f"ExpSlot={request['expected_slot']:3d} | IsUpd={request['is_upd']} → Moved to provision queue at Slot={current_slot}"
-            #     )
 
     def sort_update_request(self):
         pass
@@ -69,31 +59,24 @@ class ProvisionRequestAllocatorFF(threading.Thread):
             with self.simulation_lock:
                 if not self.simulation[0]:
                     break
-
-            with self.queue_lock:
-                if not self.provisional_request_queue:
-                    time.sleep(0.00001)
-                    continue
             
             with self.global_slot_counter_lock:
                 current_slot = self.global_slot_counter[0]
                 self.insert_from_update_queue(current_slot)
 
-
-            request = self.provisional_request_queue.popleft()
-
+            with self.queue_lock:
+                if not self.provisional_request_queue:
+                    time.sleep(0.00001)
+                    continue
+                request = self.provisional_request_queue.popleft()
+            
             if request['is_upd']:
                 log_start_alloc.info(f"UR: {request['id']:06d} 🔁 ALLOCATING | Src: {request['src']:2d} → Dst: {request['dst']:2d}")
             else:
                 log_start_alloc.info(f"PR: {request['id']:06d} 🔁 ALLOCATING | Src: {request['src']:2d} → Dst: {request['dst']:2d}")
 
-
-
-            
             if request['is_upd']:
                 path = request['path']       # previously allocated path
-                wavelength = request['wavelength']
-                original_slot_range = request['slot_range']
                 slots_needed = request['slots']
 
                 allocated = False
@@ -103,10 +86,12 @@ class ProvisionRequestAllocatorFF(threading.Thread):
                     # Avoid overlap with current slot
                     if current_slot in slot_range:
                         continue
-
-                    if self.tdm_matrix.check_and_allocate_slots(path, wavelength, slot_range, request):
-                        allocated = True
-                        log_alloc.info(f"UR: {request['id']:06d} 🔁 ALLOCATED | Src: {request['src']:2d} → Dst: {request['dst']:2d} | Slots: {slots_needed:2d} | Wvl: {wavelength:1d} | SlotRange: {str(slot_range):<20}")
+                    for wavelength in range(settings.NUM_WAVELENGTHS):
+                        if self.tdm_matrix.check_and_allocate_slots(path, wavelength, slot_range, request):
+                            allocated = True
+                            log_alloc.info(f"UR: {request['id']:06d} 🔁 ALLOCATED | Src: {request['src']:2d} → Dst: {request['dst']:2d} | Slots: {slots_needed:2d} | Wvl: {wavelength:1d} | SlotRange: {str(slot_range):<20}")
+                            break
+                    if allocated:
                         break
 
                 if not allocated:
