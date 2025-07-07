@@ -52,8 +52,7 @@ def run_simulation():
     erlang_values = list(range(20, settings.MAX_ERLANG, 20))
     
     for i in range(5):
-        settings.CURRENT_ERLANG = 0
-        settings.LAMBDA = 0
+        
         seed_value = 42  # or any fixed number
         request_rng = random.Random(seed_value)
 
@@ -102,39 +101,28 @@ def run_simulation():
         tdm_matrix = TDMMatrix(network.unique_links, global_slot_counter)   # Initializing the TDM Matrix
 
         # Class Based Threads
-        slot_processor = SlotProcessor(simulation, simulation_lock, global_slot_counter, cycle_count, tdm_matrix, slot_ready_event, slot_done_event, request_times, request_times_lock, update_request_queue, update_request_queue_lock)
+        
         reqeust_generator = RequesterGenerator(simulation, simulation_lock, provision_request_queue, provision_request_queue_lock, global_slot_counter, global_slot_counter_lock, total_generated_requests, requests_counter_lock, request_times, request_times_lock, request_rng, request_list)
         request_allocator = ProvisionRequestAllocatorFF(simulation, simulation_lock, network, tdm_matrix, provision_request_queue, provision_request_blocked, global_slot_counter, global_slot_counter_lock, total_blocked_requests, requests_counter_lock, request_times, request_times_lock, update_request_queue, update_request_queue_lock)
-
+        slot_processor = SlotProcessor(simulation, simulation_lock, global_slot_counter, cycle_count, tdm_matrix, slot_ready_event, slot_done_event, request_times, request_times_lock, update_request_queue, update_request_queue_lock)
         # Starting the Threads
-        slot_processor.start()
+        
         reqeust_generator.start()
         request_allocator.start()
+        time.sleep(0.1)
+        slot_processor.start()
 
         total_generated = 0
         total_blocked = 0
         
         try:
         
-            for traffic_load in range(20, 260, 20):
+            for erlang in range(20, 260, 20):
                
-                settings.CURRENT_ERLANG = traffic_load
-                
-                erlang = traffic_load
-
-                # Calulating The Average Holding Time of Request in order to calculate Arrival Rate of Request based on ERLANG
-                min_slots_required = settings.MIN_SLOTS
-                max_slots_required = settings.MAX_SLOTS
-                min_updates_required = settings.MIN_UPDATES
-                max_updates_required = settings.MAX_UPDATES
-                slot_time = settings.SLOT_DURATION
-
-                # Estimate Average Holding Time H
-                avg_slots = ((min_slots_required + max_slots_required) / 2)  * max_updates_required 
-                holding_time = avg_slots *  slot_time  # in seconds
-
+                settings.CURRENT_ERLANG = erlang
                 # Compute λ to match target Erlang
-                settings.LAMBDA = int(erlang / holding_time)
+
+                settings.LAMBDA = int(erlang / settings.HOLDING_TIME)
                 
                 for slot in range((settings.MAX_CYCLES * settings.NUM_SLOTS)):
                     # making the slot available to process

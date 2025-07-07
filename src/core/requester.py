@@ -37,8 +37,7 @@ class RequesterGenerator(threading.Thread):
                 if not self.simulation[0]:
                     break
             try:
-                while settings.LAMBDA == 0:
-                    time.sleep(0.0001)
+               
                 arrival_interval = self.request_rng.expovariate(settings.LAMBDA)
                 #arrival_interval = random.expovariate(settings.LAMBDA)
                 #time.sleep(arrival_interval)
@@ -74,5 +73,5 @@ class RequesterGenerator(threading.Thread):
                         self.request_times[request['id']] = {'start': time.time(), 'end': None}
 
             except Exception as e:
-                logging.error(f"Error generating request: {e}")
+                logging.error(f"Error generating request ****: {e}")
                 log_req.error(f"⚠️ Exception in requester: {e}")

@@ -76,7 +76,7 @@ class ProvisionRequestAllocatorFF(threading.Thread):
                 log_start_alloc.info(f"PR: {request['id']:06d} 🔁 ALLOCATING | Src: {request['src']:2d} → Dst: {request['dst']:2d}")
 
             if request['is_upd']:
-                path = request['path']       # previously allocated path
+                path = request['path']      
                 slots_needed = request['slots']
 
                 allocated = False
@@ -87,7 +87,7 @@ class ProvisionRequestAllocatorFF(threading.Thread):
                     if current_slot in slot_range:
                         continue
                     for wavelength in range(settings.NUM_WAVELENGTHS):
-                        if self.tdm_matrix.check_and_allocate_slots(path, wavelength, slot_range, request):
+                        if self.tdm_matrix.check_and_allocate_slots(path, wavelength, slot_range, request, current_slot):
                             allocated = True
                             log_alloc.info(f"UR: {request['id']:06d} 🔁 ALLOCATED | Src: {request['src']:2d} → Dst: {request['dst']:2d} | Slots: {slots_needed:2d} | Wvl: {wavelength:1d} | SlotRange: {str(slot_range):<20}")
                             break
@@ -131,7 +131,7 @@ class ProvisionRequestAllocatorFF(threading.Thread):
                             if current_slot in slot_range:
                                 continue
 
-                            if self.tdm_matrix.check_and_allocate_slots(path, wavelength, slot_range, request):
+                            if self.tdm_matrix.check_and_allocate_slots(path, wavelength, slot_range, request, current_slot):
                                 allocated = True
                                 log_alloc.info(f"PR: {request['id']:06d} ✅ ALLOCATED | Src: {request['src']:2d} → Dst: {request['dst']:2d} | Slots: {request['slots']:2d} | Wvl: {wavelength:1d} | SlotRange: {str(slot_range):>13}")
                                 break

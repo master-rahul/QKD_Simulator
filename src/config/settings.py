@@ -1,5 +1,6 @@
 # src/config/setting.py
 import random
+from math import ceil
 
 NODES = list(range(14))
 LINKS = [tuple(sorted(link)) for link in [
@@ -17,18 +18,17 @@ LINKS = [tuple(sorted(link)) for link in [
 # LINKS = random.sample(all_possible_links, 44)
 
 MAX_CYCLES = 1
-NUM_SLOTS = 50
+NUM_SLOTS = 200
 NUM_WAVELENGTHS = 4
-LAMBDA = 0
 MIN_SLOTS = 1
 MAX_SLOTS = 5
 MIN_SECURITY = 1
 MAX_SECURITY = 4
-KEY_UPDATE_TIME = {1: 5, 2: 10, 3: 15, 4: 20, 5: 25}
+KEY_UPDATE_TIME = {1: 50, 2: 60, 3: 70, 4: 80, 5: 90}
 MIN_UPDATES = 0
 MAX_UPDATES = 3
 K_PATHS = 5
-SLOT_DURATION = 0.1
+SLOT_DURATION = 0.02
 LOG_FILES = {
     'slot_processor': 'logs/slot_processor.log',
     'requester': 'logs/requester.log',
@@ -39,5 +39,8 @@ LOG_FILES = {
     'simulation': 'logs/simulation.log',
     'simulation_results' : 'logs/simulation_results.csv'
 }
-CURRENT_ERLANG = 0
+CURRENT_ERLANG = 20
 MAX_ERLANG = 260
+HOLDING_TIME = ceil((MIN_SLOTS + MAX_SLOTS) / 2) * ceil((MIN_UPDATES + MAX_UPDATES) / 2) * SLOT_DURATION
+#LAMBDA = CURRENT_ERLANG / HOLDING_TIME
+LAMBDA = 10

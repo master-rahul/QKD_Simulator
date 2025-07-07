@@ -1,5 +1,5 @@
 # # src/core/tdm_matrix.py
-
+import copy
 import threading
 
 from src.config import settings
@@ -74,7 +74,7 @@ class TDMMatrix:
 
 
 
-    def check_and_allocate_slots(self, path, wavelength, slot_range, request):
+    def check_and_allocate_slots(self, path, wavelength, slot_range, request, current_slot):
         with self.lock:
             for link in path:
                 sorted_link = tuple(sorted(link))
@@ -86,18 +86,20 @@ class TDMMatrix:
             request['path'] = path
             request['wavelength'] = wavelength
             request['slot_range'] = slot_range
+            
+           
+            if request['upd_cnt'] > 0:
+                request['expected_slot'] = (current_slot + request['slots'] + request['upd_int']) % settings.NUM_SLOTS
 
             slots_remaining = len(slot_range) - 1
             for link in path:
                 sorted_link = tuple(sorted(link))
                 for slot in slot_range:
                     # Use a shallow copy to store separate per-slot request instance
-                    per_slot_request = request.copy()
+                    per_slot_request = copy.deepcopy(request)
                     per_slot_request['slt_rem'] = slots_remaining
                     self.tdm_matrix[sorted_link][wavelength][slot] = per_slot_request
                     slots_remaining -= 1
 
             self.remaining_slots[request['id']] = len(slot_range)
             return True
-
-            

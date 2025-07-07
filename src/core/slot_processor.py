@@ -41,10 +41,9 @@ class SlotProcessor(threading.Thread):
         update_list = []
         for request in request_ended:
             if request['upd_cnt'] > 0:
-                if request['is_upd']:
-                    request['upd_cnt'] -= 1
-                else:
+                if not request['is_upd']:
                     request['is_upd'] = True
+                request['upd_cnt'] -= 1    
                 request['expected_slot'] = (current_slot + request['upd_int']) % settings.NUM_SLOTS
                 update_list.append(copy.deepcopy(request))  # 🔄 avoid shared state
         if update_list:
